@@ -1,12 +1,17 @@
 {
-  "version": "1.0.0-beta.9",
-  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.9/BMS-Glass.exe",
-  "sha256": "baf19c7e53e8fb70fee3820c331106dd385dab6dfb30ba34ee7448792380ea0c",
-  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.9/BMS-Glass-Setup-1.0.0-beta.9.exe",
-  "setup_sha256": "8267f2b94a067758bd0de0121727779d37855e74ca4aa617f83919ab4646d93d",
-  "notes": "1.0.0-beta.9 : couleurs Link 16 comme dans l'avion — les équipiers de ton vol en bleu, tous les autres amis en vert (ennemis rouges, inconnus jaunes). Les avions au sol (parqués ou au roulage) ne sont plus affichés sur le TSD et le SIT, sauf ton vol et les membres du groupe d'escadrille ; plus aucun contact ni étiquette sous les touches et les lignes d'information. Audit complet de l'appli : SET en trois onglets (AFFICHAGE, ESCADRILLE, SYSTÈME), les réglages de l'hôte sont dans l'administration seulement (langue, avion, cartes, rangs, transport, console) ; RFSH et NITE partout ; une touche grisée est sans effet ; petite barre sous les touches à appui long ; libellés de touches sur fond noir, indications du TSD sur fond noir à 70 % ; défilement de la liste des checklists ; BACK sur la page EMER ; touches PDC et DTC toujours visibles (grisées quand il n'y a rien à ouvrir). Administration, carte Contrôleur : un seul bouton Connecter / Déconnecter qui vérifie la liaison, la clé reste dans son champ pendant la session. Stabilité : une erreur de dessin ne fige plus la page (elle se relance seule), reprise sans rechargement après une coupure du PC, envoi des touches vers BMS protégé contre un blocage, la fenêtre de l'écran étendu n'est plus relancée au changement d'interface, flux de BMS muet sans reconnexions en rafale. Urgence : levée à la fin de mission. Textes français et anglais relus ; manuels français et anglais refaits (démarrage rapide, procédures pas à pas, dépannage, glossaire) avec les captures dans chaque langue. À confirmer en vol (retours bienvenus) : couleurs en vol à plusieurs, disparition et retour des avions au décollage et à l'atterrissage, relief de l'aide à l'urgence, écran étendu au changement d'interface.",
-  "date": "2026-11-25",
+  "version": "1.0.0-beta.10",
+  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.10/BMS-Glass.exe",
+  "sha256": "2843cf755118b7bccce7eeae7a6a3f6b5c69afa323c71985883a3c850ab974c6",
+  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.10/BMS-Glass-Setup-1.0.0-beta.10.exe",
+  "setup_sha256": "a6d33ccb22ee5710361c3f60dc5e036841b394dcac02a6f6b3d13041d8e5aeb5",
+  "notes": "1.0.0-beta.10 : Eagle PAD — le plan de vol s'affiche par défaut en symbologie MPCD (route et triangles jaunes, numéro dans le triangle, triangle vide pour le point actif) avec la numérotation F-15 « B, 1, 2… » ; les deux se règlent dans l'administration (Tablette › Affichage) ou sur la tablette, et les pages de saisie gardent les numéros de BMS (avec « B », le PAD affiche un cran de moins que BMS). Cadre physique : chaque bouton du cadre CPD ou PAD peut recevoir une touche de clavier ou un bouton de joystick. Macros joystick : un bouton envoie plusieurs commandes BMS à l'appui et au relâchement, avec proposition de touches libres. Administration réorganisée par usage : 8 entrées, onglets, recherche de réglage (Ctrl K), QR code en fenêtre. Bouton RTT ON/OFF sur l'accueil, avec lancement en même temps que la tablette (option). Option « sans cadre dessiné » avec décalage et taille de l'image. Diagnostic tactile (SET › SYSTÈME › DIAG, code 1098) avec journal à joindre au signalement. TOLD du F-15C étalonné sur des mesures en vol puis affiné par tes décollages et atterrissages ; altitude, chaleur et piste mouillée restent extrapolées. Carte de fond : DIM jusqu'à 10 %. Liaison console (contrat v29) : PDC annulée par le contrôleur retirée de la tablette, indicatif refusé signalé. Manuels français et anglais à jour ; les autres langues gardent l'ancien manuel et reçoivent les nouveaux textes en anglais jusqu'à la 1.0. Non prouvé en vol : lecture du joystick et du clavier, lancement du RTT, écran étendu avec image décalée (code Windows vérifié par relecture seulement).",
+  "date": "2026-11-29",
   "changelog": [
+    {
+      "version": "1.0.0-beta.10",
+      "date": "2026-11-29",
+      "notes": "1.0.0-beta.10 : Eagle PAD — le plan de vol s'affiche par défaut en symbologie MPCD (route et triangles jaunes, numéro dans le triangle, triangle vide pour le point actif) avec la numérotation F-15 « B, 1, 2… » ; les deux se règlent dans l'administration (Tablette › Affichage) ou sur la tablette, et les pages de saisie gardent les numéros de BMS (avec « B », le PAD affiche un cran de moins que BMS). Cadre physique : chaque bouton du cadre CPD ou PAD peut recevoir une touche de clavier ou un bouton de joystick. Macros joystick : un bouton envoie plusieurs commandes BMS à l'appui et au relâchement, avec proposition de touches libres. Administration réorganisée par usage : 8 entrées, onglets, recherche de réglage (Ctrl K), QR code en fenêtre. Bouton RTT ON/OFF sur l'accueil, avec lancement en même temps que la tablette (option). Option « sans cadre dessiné » avec décalage et taille de l'image. Diagnostic tactile (SET › SYSTÈME › DIAG, code 1098) avec journal à joindre au signalement. TOLD du F-15C étalonné sur des mesures en vol puis affiné par tes décollages et atterrissages ; altitude, chaleur et piste mouillée restent extrapolées. Carte de fond : DIM jusqu'à 10 %. Liaison console (contrat v29) : PDC annulée par le contrôleur retirée de la tablette, indicatif refusé signalé. Manuels français et anglais à jour ; les autres langues gardent l'ancien manuel et reçoivent les nouveaux textes en anglais jusqu'à la 1.0. Non prouvé en vol : lecture du joystick et du clavier, lancement du RTT, écran étendu avec image décalée (code Windows vérifié par relecture seulement)."
+    },
     {
       "version": "1.0.0-beta.9",
       "date": "2026-11-25",
@@ -201,14 +206,9 @@
       "version": "0.8.1-beta",
       "date": "2026-11-15",
       "notes": "Bouton Soutenir le projet (don PayPal)"
-    },
-    {
-      "version": "0.8.0-beta",
-      "date": "2026-11-15",
-      "notes": "EWS informatif (rubans CHAFF/FLARE et tuiles), sans OSB"
     }
   ],
-  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.9/BMS-Glass-Server-Setup-1.0.0-beta.9.exe",
-  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.9/bms-glass-server-linux-amd64",
-  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.9/bms-glass-server-linux-arm64"
+  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.10/BMS-Glass-Server-Setup-1.0.0-beta.10.exe",
+  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.10/bms-glass-server-linux-amd64",
+  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.10/bms-glass-server-linux-arm64"
 }
