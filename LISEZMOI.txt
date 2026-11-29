@@ -1,0 +1,1 @@
+Signalements BMS Glass, chiffrés (.bmsfb). Illisibles sans la clé privée, qui n'est pas ici.
