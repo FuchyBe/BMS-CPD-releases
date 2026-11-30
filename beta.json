@@ -1,12 +1,17 @@
 {
-  "version": "1.0.0-beta.10",
-  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.10/BMS-Glass.exe",
-  "sha256": "2843cf755118b7bccce7eeae7a6a3f6b5c69afa323c71985883a3c850ab974c6",
-  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.10/BMS-Glass-Setup-1.0.0-beta.10.exe",
-  "setup_sha256": "a6d33ccb22ee5710361c3f60dc5e036841b394dcac02a6f6b3d13041d8e5aeb5",
-  "notes": "1.0.0-beta.10 : Eagle PAD — le plan de vol s'affiche par défaut en symbologie MPCD (route et triangles jaunes, numéro dans le triangle, triangle vide pour le point actif) avec la numérotation F-15 « B, 1, 2… » ; les deux se règlent dans l'administration (Tablette › Affichage) ou sur la tablette, et les pages de saisie gardent les numéros de BMS (avec « B », le PAD affiche un cran de moins que BMS). Cadre physique : chaque bouton du cadre CPD ou PAD peut recevoir une touche de clavier ou un bouton de joystick. Macros joystick : un bouton envoie plusieurs commandes BMS à l'appui et au relâchement, avec proposition de touches libres. Administration réorganisée par usage : 8 entrées, onglets, recherche de réglage (Ctrl K), QR code en fenêtre. Bouton RTT ON/OFF sur l'accueil, avec lancement en même temps que la tablette (option). Option « sans cadre dessiné » avec décalage et taille de l'image. Diagnostic tactile (SET › SYSTÈME › DIAG, code 1098) avec journal à joindre au signalement. TOLD du F-15C étalonné sur des mesures en vol puis affiné par tes décollages et atterrissages ; altitude, chaleur et piste mouillée restent extrapolées. Carte de fond : DIM jusqu'à 10 %. Liaison console (contrat v29) : PDC annulée par le contrôleur retirée de la tablette, indicatif refusé signalé. Manuels français et anglais à jour ; les autres langues gardent l'ancien manuel et reçoivent les nouveaux textes en anglais jusqu'à la 1.0. Non prouvé en vol : lecture du joystick et du clavier, lancement du RTT, écran étendu avec image décalée (code Windows vérifié par relecture seulement).",
-  "date": "2026-11-29",
+  "version": "1.0.0-beta.11",
+  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11/BMS-Glass.exe",
+  "sha256": "3f4dc8318db61e67b640ab1ac57dea86a85165ad204c6144834166ffad4f29f0",
+  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11/BMS-Glass-Setup-1.0.0-beta.11.exe",
+  "setup_sha256": "0de5c4f3fe1bdff5f26afb36beb5f9fabe64e1bdc9fa785359597eb1a45a99d0",
+  "notes": "1.0.0-beta.11 : Datalink réaliste seul (l'image « tout voir » est supprimée) : balayage radar, identification après deux balayages, portée selon le type d'avion, et relief — un ennemi ou un ami caché par le terrain n'est plus affiché, sauf relais par un AWACS ou un ravitailleur ami. Cockpit Builder (admin, Tablette › Cockpit Builder) : libellés des touches et indications de la carte déplaçables, et écran non tactile piloté entièrement par les touches du cadre (menus, listes, documents, PDC par ACK puis WILCO / UNABLE). RWR en écran séparé sur un autre moniteur du PC (rond ou carré, réglable) ; les pages RWR et TEWS des tablettes ne changent pas. Page STBY du CPD refaite (modes sur L3, bandeau moteur avec couleurs d'alerte, liste des points avec TOS et ETA) et style 2 en option : écran de vol au-dessus de la rose de cap sur la carte. Allumage de la tablette avec l'avion (interrupteur batterie ou MFD), écran de démarrage (option, 20 s) et image de démarrage. Page MFD : L1 alterne MFD gauche / droit. Non prouvé en vol : le relief avec les fichiers réels de BMS, le relais par ravitailleur, la lecture de l'interrupteur batterie et des génératrices, et le code Windows (fenêtre RWR, joystick, clavier, RTT), vérifiés seulement en mode démo ou par relecture ; merci de signaler tout défaut.",
+  "date": "2026-11-30",
   "changelog": [
+    {
+      "version": "1.0.0-beta.11",
+      "date": "2026-11-30",
+      "notes": "1.0.0-beta.11 : Datalink réaliste seul (l'image « tout voir » est supprimée) : balayage radar, identification après deux balayages, portée selon le type d'avion, et relief — un ennemi ou un ami caché par le terrain n'est plus affiché, sauf relais par un AWACS ou un ravitailleur ami. Cockpit Builder (admin, Tablette › Cockpit Builder) : libellés des touches et indications de la carte déplaçables, et écran non tactile piloté entièrement par les touches du cadre (menus, listes, documents, PDC par ACK puis WILCO / UNABLE). RWR en écran séparé sur un autre moniteur du PC (rond ou carré, réglable) ; les pages RWR et TEWS des tablettes ne changent pas. Page STBY du CPD refaite (modes sur L3, bandeau moteur avec couleurs d'alerte, liste des points avec TOS et ETA) et style 2 en option : écran de vol au-dessus de la rose de cap sur la carte. Allumage de la tablette avec l'avion (interrupteur batterie ou MFD), écran de démarrage (option, 20 s) et image de démarrage. Page MFD : L1 alterne MFD gauche / droit. Non prouvé en vol : le relief avec les fichiers réels de BMS, le relais par ravitailleur, la lecture de l'interrupteur batterie et des génératrices, et le code Windows (fenêtre RWR, joystick, clavier, RTT), vérifiés seulement en mode démo ou par relecture ; merci de signaler tout défaut."
+    },
     {
       "version": "1.0.0-beta.10",
       "date": "2026-11-29",
@@ -201,14 +206,9 @@
       "version": "0.9.0-beta",
       "date": "2026-11-15",
       "notes": "Interface et manuel en 10 langues, manuel en ligne"
-    },
-    {
-      "version": "0.8.1-beta",
-      "date": "2026-11-15",
-      "notes": "Bouton Soutenir le projet (don PayPal)"
     }
   ],
-  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.10/BMS-Glass-Server-Setup-1.0.0-beta.10.exe",
-  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.10/bms-glass-server-linux-amd64",
-  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.10/bms-glass-server-linux-arm64"
+  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11/BMS-Glass-Server-Setup-1.0.0-beta.11.exe",
+  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11/bms-glass-server-linux-amd64",
+  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11/bms-glass-server-linux-arm64"
 }
