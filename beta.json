@@ -1,12 +1,17 @@
 {
-  "version": "1.0.0-beta.11",
-  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11/BMS-Glass.exe",
-  "sha256": "3f4dc8318db61e67b640ab1ac57dea86a85165ad204c6144834166ffad4f29f0",
-  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11/BMS-Glass-Setup-1.0.0-beta.11.exe",
-  "setup_sha256": "0de5c4f3fe1bdff5f26afb36beb5f9fabe64e1bdc9fa785359597eb1a45a99d0",
-  "notes": "1.0.0-beta.11 : Datalink réaliste seul (l'image « tout voir » est supprimée) : balayage radar, identification après deux balayages, portée selon le type d'avion, et relief — un ennemi ou un ami caché par le terrain n'est plus affiché, sauf relais par un AWACS ou un ravitailleur ami. Cockpit Builder (admin, Tablette › Cockpit Builder) : libellés des touches et indications de la carte déplaçables, et écran non tactile piloté entièrement par les touches du cadre (menus, listes, documents, PDC par ACK puis WILCO / UNABLE). RWR en écran séparé sur un autre moniteur du PC (rond ou carré, réglable) ; les pages RWR et TEWS des tablettes ne changent pas. Page STBY du CPD refaite (modes sur L3, bandeau moteur avec couleurs d'alerte, liste des points avec TOS et ETA) et style 2 en option : écran de vol au-dessus de la rose de cap sur la carte. Allumage de la tablette avec l'avion (interrupteur batterie ou MFD), écran de démarrage (option, 20 s) et image de démarrage. Page MFD : L1 alterne MFD gauche / droit. Non prouvé en vol : le relief avec les fichiers réels de BMS, le relais par ravitailleur, la lecture de l'interrupteur batterie et des génératrices, et le code Windows (fenêtre RWR, joystick, clavier, RTT), vérifiés seulement en mode démo ou par relecture ; merci de signaler tout défaut.",
+  "version": "1.0.0-beta.11.1",
+  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.1/BMS-Glass.exe",
+  "sha256": "cc7ebb66292eb487429c93aab29bceb1128493a4652cff54b9b041bbaf07c068",
+  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.1/BMS-Glass-Setup-1.0.0-beta.11.1.exe",
+  "setup_sha256": "dc9e0ae38238df5067289545c72c0bbbcce58a29898dc86860913e125edf9e91",
+  "notes": "1.0.0-beta.11.1 : Relief du datalink — le relief de la Corée était lu puis refusé par la vérification ; il est maintenant accepté et le masquage par le terrain fonctionne (règle valable pour tous les théâtres). Mise à jour — une mise à jour lancée dans les 30 secondes après le démarrage échouait au premier essai ; corrigé. Page STBY (style 1) — la liste des points reste écrite en entier (points passés grisés, ETA --:--:--), la ligne du point sélectionné est en bleu, et le haut de la page affiche l'heure Zulu de BMS et l'heure locale du théâtre quand ses fichiers donnent le fuseau. Non prouvé en vol : le relief n'a été vérifié qu'en rejouant les fichiers de terrain de la Corée hors vol ; la lecture du fuseau n'a pas été vérifiée sur une installation réelle (sans fuseau trouvé, seule l'heure Zulu s'affiche).",
   "date": "2026-11-30",
   "changelog": [
+    {
+      "version": "1.0.0-beta.11.1",
+      "date": "2026-11-30",
+      "notes": "1.0.0-beta.11.1 : Relief du datalink — le relief de la Corée était lu puis refusé par la vérification ; il est maintenant accepté et le masquage par le terrain fonctionne (règle valable pour tous les théâtres). Mise à jour — une mise à jour lancée dans les 30 secondes après le démarrage échouait au premier essai ; corrigé. Page STBY (style 1) — la liste des points reste écrite en entier (points passés grisés, ETA --:--:--), la ligne du point sélectionné est en bleu, et le haut de la page affiche l'heure Zulu de BMS et l'heure locale du théâtre quand ses fichiers donnent le fuseau. Non prouvé en vol : le relief n'a été vérifié qu'en rejouant les fichiers de terrain de la Corée hors vol ; la lecture du fuseau n'a pas été vérifiée sur une installation réelle (sans fuseau trouvé, seule l'heure Zulu s'affiche)."
+    },
     {
       "version": "1.0.0-beta.11",
       "date": "2026-11-30",
@@ -201,14 +206,9 @@
       "version": "0.9.1-beta",
       "date": "2026-11-15",
       "notes": "Clavier partout, MAP OFF, trait STPT, cartes à l'appui long, aérodromes par distance"
-    },
-    {
-      "version": "0.9.0-beta",
-      "date": "2026-11-15",
-      "notes": "Interface et manuel en 10 langues, manuel en ligne"
     }
   ],
-  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11/BMS-Glass-Server-Setup-1.0.0-beta.11.exe",
-  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11/bms-glass-server-linux-amd64",
-  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11/bms-glass-server-linux-arm64"
+  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.1/BMS-Glass-Server-Setup-1.0.0-beta.11.1.exe",
+  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.1/bms-glass-server-linux-amd64",
+  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.1/bms-glass-server-linux-arm64"
 }
