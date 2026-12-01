@@ -10,4 +10,4 @@ F-16 CPD et F-15C Eagle PAD sur tablette, pour Falcon BMS 4.38 (ex-BMS-CPD).
 - **Mise à jour automatique** : BMS Glass lit `beta.json` dans ce dépôt et propose la nouvelle version dans sa page d'administration.
 - **Format des couches tactiques** : `format/format-cpd.md`.
 
-Ce dépôt ne contient que les fichiers publiés. Les versions 0.x (BMS-CPD) et les versions 1.0.0-beta.2 à beta.9 ont été retirées ; les versions disponibles sont la 1.0.0-beta.10 et la 1.0.0-beta.11.
+Ce dépôt ne contient que les fichiers publiés. Les versions 0.x (BMS-CPD) et les versions 1.0.0-beta.2 à beta.9 ont été retirées ; les versions disponibles commencent à la 1.0.0-beta.10 (dernière : voir `beta.json`).
