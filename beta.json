@@ -1,12 +1,17 @@
 {
-  "version": "1.0.0-beta.11.1",
-  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.1/BMS-Glass.exe",
-  "sha256": "cc7ebb66292eb487429c93aab29bceb1128493a4652cff54b9b041bbaf07c068",
-  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.1/BMS-Glass-Setup-1.0.0-beta.11.1.exe",
-  "setup_sha256": "dc9e0ae38238df5067289545c72c0bbbcce58a29898dc86860913e125edf9e91",
-  "notes": "1.0.0-beta.11.1 : Relief du datalink — le relief de la Corée était lu puis refusé par la vérification ; il est maintenant accepté et le masquage par le terrain fonctionne (règle valable pour tous les théâtres). Mise à jour — une mise à jour lancée dans les 30 secondes après le démarrage échouait au premier essai ; corrigé. Page STBY (style 1) — la liste des points reste écrite en entier (points passés grisés, ETA --:--:--), la ligne du point sélectionné est en bleu, et le haut de la page affiche l'heure Zulu de BMS et l'heure locale du théâtre quand ses fichiers donnent le fuseau. Non prouvé en vol : le relief n'a été vérifié qu'en rejouant les fichiers de terrain de la Corée hors vol ; la lecture du fuseau n'a pas été vérifiée sur une installation réelle (sans fuseau trouvé, seule l'heure Zulu s'affiche).",
-  "date": "2026-11-30",
+  "version": "1.0.0-beta.11.2",
+  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.2/BMS-Glass.exe",
+  "sha256": "6c2e2e497219702d96b0e750af25037a7567645df5549ea56a5e27ce30201651",
+  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.2/BMS-Glass-Setup-1.0.0-beta.11.2.exe",
+  "setup_sha256": "6e3071e69c55fe6c66b5b6570bfbf52774e98260f24f6895190e19953241e79a",
+  "notes": "1.0.0-beta.11.2 : RWR séparé — nouvelle forme « Threat display » avec trois pages (TAC : cadran des menaces ; SYS : état du RWR, des leurres et de l'ECM ; TST : autotest, rechargement des bases, mire d'écran) ; les libellés HOFF, LNCH, UNK, SRCH, ALOW, PWR, MODE et TGT SEP appuient sur les touches RWR de BMS (F-16) et servent de voyants ; la page RWR des tablettes ne change pas. Cockpit Builder — nouvel onglet « RWR threat display » : une touche du clavier ou un bouton de joystick pour chaque libellé, page et test. Page STBY (style 2) — heure Zulu de BMS et heure locale du théâtre en haut de l'écran de vol. Contrôleur — message clair si l'on colle l'invitation des consoles (BGC1-) à la place de l'invitation pilote (BGP1-). Non prouvé en vol : l'effet des commandes du threat display dans BMS, ses voyants et l'écoute du clavier et du joystick pour le nouvel onglet n'ont été vérifiés qu'en démonstration.",
+  "date": "2026-12-01",
   "changelog": [
+    {
+      "version": "1.0.0-beta.11.2",
+      "date": "2026-12-01",
+      "notes": "1.0.0-beta.11.2 : RWR séparé — nouvelle forme « Threat display » avec trois pages (TAC : cadran des menaces ; SYS : état du RWR, des leurres et de l'ECM ; TST : autotest, rechargement des bases, mire d'écran) ; les libellés HOFF, LNCH, UNK, SRCH, ALOW, PWR, MODE et TGT SEP appuient sur les touches RWR de BMS (F-16) et servent de voyants ; la page RWR des tablettes ne change pas. Cockpit Builder — nouvel onglet « RWR threat display » : une touche du clavier ou un bouton de joystick pour chaque libellé, page et test. Page STBY (style 2) — heure Zulu de BMS et heure locale du théâtre en haut de l'écran de vol. Contrôleur — message clair si l'on colle l'invitation des consoles (BGC1-) à la place de l'invitation pilote (BGP1-). Non prouvé en vol : l'effet des commandes du threat display dans BMS, ses voyants et l'écoute du clavier et du joystick pour le nouvel onglet n'ont été vérifiés qu'en démonstration."
+    },
     {
       "version": "1.0.0-beta.11.1",
       "date": "2026-11-30",
@@ -201,14 +206,9 @@
       "version": "0.9.2-beta",
       "date": "2026-11-15",
       "notes": "HSI : bloc NAV (STPT, ETE, ETA, carburant à l'arrivée)"
-    },
-    {
-      "version": "0.9.1-beta",
-      "date": "2026-11-15",
-      "notes": "Clavier partout, MAP OFF, trait STPT, cartes à l'appui long, aérodromes par distance"
     }
   ],
-  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.1/BMS-Glass-Server-Setup-1.0.0-beta.11.1.exe",
-  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.1/bms-glass-server-linux-amd64",
-  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.1/bms-glass-server-linux-arm64"
+  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.2/BMS-Glass-Server-Setup-1.0.0-beta.11.2.exe",
+  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.2/bms-glass-server-linux-amd64",
+  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.2/bms-glass-server-linux-arm64"
 }
