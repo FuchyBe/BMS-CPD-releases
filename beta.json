@@ -1,12 +1,17 @@
 {
-  "version": "1.0.0-beta.11.2",
-  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.2/BMS-Glass.exe",
-  "sha256": "6c2e2e497219702d96b0e750af25037a7567645df5549ea56a5e27ce30201651",
-  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.2/BMS-Glass-Setup-1.0.0-beta.11.2.exe",
-  "setup_sha256": "6e3071e69c55fe6c66b5b6570bfbf52774e98260f24f6895190e19953241e79a",
-  "notes": "1.0.0-beta.11.2 : RWR séparé — nouvelle forme « Threat display » avec trois pages (TAC : cadran des menaces ; SYS : état du RWR, des leurres et de l'ECM ; TST : autotest, rechargement des bases, mire d'écran) ; les libellés HOFF, LNCH, UNK, SRCH, ALOW, PWR, MODE et TGT SEP appuient sur les touches RWR de BMS (F-16) et servent de voyants ; la page RWR des tablettes ne change pas. Cockpit Builder — nouvel onglet « RWR threat display » : une touche du clavier ou un bouton de joystick pour chaque libellé, page et test. Page STBY (style 2) — heure Zulu de BMS et heure locale du théâtre en haut de l'écran de vol. Contrôleur — message clair si l'on colle l'invitation des consoles (BGC1-) à la place de l'invitation pilote (BGP1-). Non prouvé en vol : l'effet des commandes du threat display dans BMS, ses voyants et l'écoute du clavier et du joystick pour le nouvel onglet n'ont été vérifiés qu'en démonstration.",
-  "date": "2026-12-01",
+  "version": "1.0.0-beta.11.3",
+  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.3/BMS-Glass.exe",
+  "sha256": "38581de4b8fd5fca0ff7a420482172978fab7618da87163c7c21cae5203d1cbb",
+  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.3/BMS-Glass-Setup-1.0.0-beta.11.3.exe",
+  "setup_sha256": "80d94b45d8b3160a0ff60e9914d61adf3bc8208123c0b63aa0178072b94826dc",
+  "notes": "1.0.0-beta.11.3 : RWR séparé « Threat display » — chaque libellé se déplace et change de taille depuis l'admin (la zone tactile suit) ; ALT remplace ALOW ; CHAF et FLAR en vert, en jaune quand BMS allume son voyant de niveau bas, en rouge à 0 ; libellé ECM OFF dans la couleur de votre choix, XMT en vert quand le brouilleur émet. SYS a deux nouvelles sous-pages (PREV / NEXT, ou SYS de nouveau) : DISP (ce que tire chaque commande de largage, les six programmes de votre DTC, les quantités bingo) et DISP - VIEW (emplacements des lance-leurres remplis par les compteurs réels de BMS) ; ce que BMS ne donne pas se règle dans l'admin. Non prouvé en vol : XMT avec le vrai brouilleur et les voyants de niveau bas ont été vérifiés avec des états simulés ; les intervalles des programmes sont lus en millièmes de seconde, à confirmer contre le DED.",
+  "date": "2026-12-02",
   "changelog": [
+    {
+      "version": "1.0.0-beta.11.3",
+      "date": "2026-12-02",
+      "notes": "1.0.0-beta.11.3 : RWR séparé « Threat display » — chaque libellé se déplace et change de taille depuis l'admin (la zone tactile suit) ; ALT remplace ALOW ; CHAF et FLAR en vert, en jaune quand BMS allume son voyant de niveau bas, en rouge à 0 ; libellé ECM OFF dans la couleur de votre choix, XMT en vert quand le brouilleur émet. SYS a deux nouvelles sous-pages (PREV / NEXT, ou SYS de nouveau) : DISP (ce que tire chaque commande de largage, les six programmes de votre DTC, les quantités bingo) et DISP - VIEW (emplacements des lance-leurres remplis par les compteurs réels de BMS) ; ce que BMS ne donne pas se règle dans l'admin. Non prouvé en vol : XMT avec le vrai brouilleur et les voyants de niveau bas ont été vérifiés avec des états simulés ; les intervalles des programmes sont lus en millièmes de seconde, à confirmer contre le DED."
+    },
     {
       "version": "1.0.0-beta.11.2",
       "date": "2026-12-01",
@@ -201,14 +206,9 @@
       "version": "0.9.3-beta",
       "date": "2026-11-15",
       "notes": "Zones tactiles OSB +150 %, sans touche MODE, datalink dans la carte"
-    },
-    {
-      "version": "0.9.2-beta",
-      "date": "2026-11-15",
-      "notes": "HSI : bloc NAV (STPT, ETE, ETA, carburant à l'arrivée)"
     }
   ],
-  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.2/BMS-Glass-Server-Setup-1.0.0-beta.11.2.exe",
-  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.2/bms-glass-server-linux-amd64",
-  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.2/bms-glass-server-linux-arm64"
+  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.3/BMS-Glass-Server-Setup-1.0.0-beta.11.3.exe",
+  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.3/bms-glass-server-linux-amd64",
+  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.3/bms-glass-server-linux-arm64"
 }
