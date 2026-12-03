@@ -1,12 +1,17 @@
 {
-  "version": "1.0.0-beta.11.3",
-  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.3/BMS-Glass.exe",
-  "sha256": "38581de4b8fd5fca0ff7a420482172978fab7618da87163c7c21cae5203d1cbb",
-  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.3/BMS-Glass-Setup-1.0.0-beta.11.3.exe",
-  "setup_sha256": "80d94b45d8b3160a0ff60e9914d61adf3bc8208123c0b63aa0178072b94826dc",
-  "notes": "1.0.0-beta.11.3 : RWR séparé « Threat display » — chaque libellé se déplace et change de taille depuis l'admin (la zone tactile suit) ; ALT remplace ALOW ; CHAF et FLAR en vert, en jaune quand BMS allume son voyant de niveau bas, en rouge à 0 ; libellé ECM OFF dans la couleur de votre choix, XMT en vert quand le brouilleur émet. SYS a deux nouvelles sous-pages (PREV / NEXT, ou SYS de nouveau) : DISP (ce que tire chaque commande de largage, les six programmes de votre DTC, les quantités bingo) et DISP - VIEW (emplacements des lance-leurres remplis par les compteurs réels de BMS) ; ce que BMS ne donne pas se règle dans l'admin. Non prouvé en vol : XMT avec le vrai brouilleur et les voyants de niveau bas ont été vérifiés avec des états simulés ; les intervalles des programmes sont lus en millièmes de seconde, à confirmer contre le DED.",
-  "date": "2026-12-02",
+  "version": "1.0.0-beta.11.4",
+  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.4/BMS-Glass.exe",
+  "sha256": "7006122dd0c8bf8b28c99958fb9f5e7fd4b54ce9dcb0ba538fe9719aa2844aec",
+  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.4/BMS-Glass-Setup-1.0.0-beta.11.4.exe",
+  "setup_sha256": "9fef808363f8619787decf56389a594440409e0a4525956f1d1189dd90c18e5e",
+  "notes": "1.0.0-beta.11.4 : la page STBY du CPD s'appelle EFI, quel que soit son style (rien ne change pour l'Eagle PAD). Nouveau style 3, à choisir dans l'admin (Tablette › Affichage) : écran de vol sur les deux tiers (horizon, rubans de vitesse et d'altitude, variomètre, radiosonde, calage, échelles GS / LOC en mode ILS, ligne −2,5° et crochet d'incidence train sorti) et HSI en dessous (blocs ILS, NAV et TCN, heure, vent estimé) ; flèche pleine sur la source utilisée, distance XXX.X sur fond rouge et aiguille qui tourne sans réception, HDG ou CRS encadré, TO / FROM, voyants OM / MM, radiosonde en jaune sous l'ALOW de la DTC, vitesse sol, BINGO. Affichage automatique : la page EFI s'affiche quand vous sortez le train en vol et la page précédente revient quand vous le rentrez (option de chaque tablette, SET › AFFICHAGE, sur ON au départ, pour les trois styles). Limites : la fréquence ILS est celle de la DTC, le vent est une estimation. Non prouvé en vol : canal TACAN, voyants OM / MM, drapeau de non-réception et déclenchement par le vrai train, vérifiés avec des états simulés.",
+  "date": "2026-12-03",
   "changelog": [
+    {
+      "version": "1.0.0-beta.11.4",
+      "date": "2026-12-03",
+      "notes": "1.0.0-beta.11.4 : la page STBY du CPD s'appelle EFI, quel que soit son style (rien ne change pour l'Eagle PAD). Nouveau style 3, à choisir dans l'admin (Tablette › Affichage) : écran de vol sur les deux tiers (horizon, rubans de vitesse et d'altitude, variomètre, radiosonde, calage, échelles GS / LOC en mode ILS, ligne −2,5° et crochet d'incidence train sorti) et HSI en dessous (blocs ILS, NAV et TCN, heure, vent estimé) ; flèche pleine sur la source utilisée, distance XXX.X sur fond rouge et aiguille qui tourne sans réception, HDG ou CRS encadré, TO / FROM, voyants OM / MM, radiosonde en jaune sous l'ALOW de la DTC, vitesse sol, BINGO. Affichage automatique : la page EFI s'affiche quand vous sortez le train en vol et la page précédente revient quand vous le rentrez (option de chaque tablette, SET › AFFICHAGE, sur ON au départ, pour les trois styles). Limites : la fréquence ILS est celle de la DTC, le vent est une estimation. Non prouvé en vol : canal TACAN, voyants OM / MM, drapeau de non-réception et déclenchement par le vrai train, vérifiés avec des états simulés."
+    },
     {
       "version": "1.0.0-beta.11.3",
       "date": "2026-12-02",
@@ -201,14 +206,9 @@
       "version": "0.9.4-beta",
       "date": "2026-11-15",
       "notes": "Stabilité : fenêtres du navigateur, appels non bloquants, journal de plantage"
-    },
-    {
-      "version": "0.9.3-beta",
-      "date": "2026-11-15",
-      "notes": "Zones tactiles OSB +150 %, sans touche MODE, datalink dans la carte"
     }
   ],
-  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.3/BMS-Glass-Server-Setup-1.0.0-beta.11.3.exe",
-  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.3/bms-glass-server-linux-amd64",
-  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.3/bms-glass-server-linux-arm64"
+  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.4/BMS-Glass-Server-Setup-1.0.0-beta.11.4.exe",
+  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.4/bms-glass-server-linux-amd64",
+  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.4/bms-glass-server-linux-arm64"
 }
