@@ -1,12 +1,17 @@
 {
-  "version": "1.0.0-beta.11.5",
-  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.5/BMS-Glass.exe",
-  "sha256": "c34f15005a86ec1eef70ed8b443b98e5d138cc0d72803495af17fea3d768aa44",
-  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.5/BMS-Glass-Setup-1.0.0-beta.11.5.exe",
-  "setup_sha256": "57ec979c63d5f843a6c4807b4fe0d38f12ca9b35c1388c91825be0c3ad24185f",
-  "notes": "1.0.0-beta.11.5 : page EFI du CPD, éléments au choix. Dans l'admin (Tablette › Affichage › Page EFI (STBY) du CPD › Éléments affichés sur la page EFI), un onglet par style et une case par élément : décochez ce qui ne vous sert pas ; chaque style garde ses propres choix, et la tablette change tout de suite, même en vol. Les touches suivent l'élément : sans la case HDG, la case CRS ou le calage, leurs touches +/− disparaissent et n'envoient plus rien, boutons physiques compris (de même LIST et AOA en style 1, RNG et MAP en style 2) ; l'horizon et la touche de mode restent toujours. Style de l'EFI choisi sur la tablette : SET › AFFICHAGE › Page EFI › Style (1, 2 ou 3), appliqué tout de suite, même en vol ; chaque tablette garde le sien et l'admin ne donne plus que le style de départ. Les styles 1 et 2 reprennent les aides du style 3 : voyants OM / MM, BINGO, vitesse sol (style 1), vent estimé, radiosonde sur fond jaune sous l'ALOW de votre DTC, flèche pleine sur la source utilisée et ligne TCN, HDG ou CRS encadré (le dernier réglé), XXX.X sur fond rouge et aiguille creuse qui tourne sans réception. Changements visibles : en style 1 les voyants OM / MM passent de l'horizon au bandeau du haut ; en style 2 la radiosonde suit l'ALOW de la DTC (l'ancien seuil de 500 ft reste sans DTC lue). Non prouvé en vol : le canal TACAN, les voyants OM / MM et le drapeau de non-réception n'ont été vérifiés qu'avec des états simulés.",
-  "date": "2026-12-03",
+  "version": "1.0.0-beta.11.6",
+  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.6/BMS-Glass.exe",
+  "sha256": "035b32468a86e7ebadf88d489f844253c79f768a152e5e697fcd22c5573ab679",
+  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.6/BMS-Glass-Setup-1.0.0-beta.11.6.exe",
+  "setup_sha256": "d3a55e44fc7b3e543147cf267a89bd610998b975c0c0208819217b2b51cdebc0",
+  "notes": "1.0.0-beta.11.6 : CPD, touches du bas en trois lettres : BRF (briefing), CKL (checklists), CHT (cartes), KNB (kneeboard), SET ; dans SET › AFFICHAGE, « Noms des touches du bas » redonne les noms longs (BRIEF, CHKL, CHRT, KNBD) à qui les préfère. Libellés haut et bas plus gros : SET › AFFICHAGE › « Taille des libellés haut et bas », 100, 120 ou 140 %, par tablette ; les libellés des côtés ne changent pas. Threat display (RWR séparé) : quatre libellés par côté comme le vrai boîtier, avec PRIO (priorité) à gauche et SEP (séparation des cibles) à droite, allumés en vert quand la fonction est active, déplaçables et redimensionnables dans l'admin comme les autres. À savoir : les six libellés latéraux du threat display ont été resserrés pour faire la place ; si vous les aviez alignés sur un boîtier réel, replacez-les (admin › Tablette › RWR séparé › Personnaliser le RWR). Dans le Cockpit Builder, les touches B1 à B4 du CPD s'appellent maintenant BRF, CKL, CHT, KNB ; vos attributions ne changent pas. L'Eagle PAD garde ses noms. Le manuel et ses captures nomment encore les pages par leurs noms longs. Non prouvé en vol : l'effet de PRIO et SEP dans BMS et leurs voyants n'ont été vérifiés qu'en démonstration.",
+  "date": "2026-12-05",
   "changelog": [
+    {
+      "version": "1.0.0-beta.11.6",
+      "date": "2026-12-05",
+      "notes": "1.0.0-beta.11.6 : CPD, touches du bas en trois lettres : BRF (briefing), CKL (checklists), CHT (cartes), KNB (kneeboard), SET ; dans SET › AFFICHAGE, « Noms des touches du bas » redonne les noms longs (BRIEF, CHKL, CHRT, KNBD) à qui les préfère. Libellés haut et bas plus gros : SET › AFFICHAGE › « Taille des libellés haut et bas », 100, 120 ou 140 %, par tablette ; les libellés des côtés ne changent pas. Threat display (RWR séparé) : quatre libellés par côté comme le vrai boîtier, avec PRIO (priorité) à gauche et SEP (séparation des cibles) à droite, allumés en vert quand la fonction est active, déplaçables et redimensionnables dans l'admin comme les autres. À savoir : les six libellés latéraux du threat display ont été resserrés pour faire la place ; si vous les aviez alignés sur un boîtier réel, replacez-les (admin › Tablette › RWR séparé › Personnaliser le RWR). Dans le Cockpit Builder, les touches B1 à B4 du CPD s'appellent maintenant BRF, CKL, CHT, KNB ; vos attributions ne changent pas. L'Eagle PAD garde ses noms. Le manuel et ses captures nomment encore les pages par leurs noms longs. Non prouvé en vol : l'effet de PRIO et SEP dans BMS et leurs voyants n'ont été vérifiés qu'en démonstration."
+    },
     {
       "version": "1.0.0-beta.11.5",
       "date": "2026-12-03",
@@ -201,14 +206,9 @@
       "version": "0.9.6-beta",
       "date": "2026-11-16",
       "notes": "Page DOC à la place de l'EWS, TGT retiré, manuel 10 langues"
-    },
-    {
-      "version": "0.9.5-beta",
-      "date": "2026-11-15",
-      "notes": "TSD : bullseye OWN / TGT, point radar, fonds à 40 %, DLINK"
     }
   ],
-  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.5/BMS-Glass-Server-Setup-1.0.0-beta.11.5.exe",
-  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.5/bms-glass-server-linux-amd64",
-  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.5/bms-glass-server-linux-arm64"
+  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.6/BMS-Glass-Server-Setup-1.0.0-beta.11.6.exe",
+  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.6/bms-glass-server-linux-amd64",
+  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.6/bms-glass-server-linux-arm64"
 }
