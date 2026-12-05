@@ -1,12 +1,17 @@
 {
-  "version": "1.0.0-beta.11.6",
-  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.6/BMS-Glass.exe",
-  "sha256": "035b32468a86e7ebadf88d489f844253c79f768a152e5e697fcd22c5573ab679",
-  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.6/BMS-Glass-Setup-1.0.0-beta.11.6.exe",
-  "setup_sha256": "d3a55e44fc7b3e543147cf267a89bd610998b975c0c0208819217b2b51cdebc0",
-  "notes": "1.0.0-beta.11.6 : CPD, touches du bas en trois lettres : BRF (briefing), CKL (checklists), CHT (cartes), KNB (kneeboard), SET ; dans SET › AFFICHAGE, « Noms des touches du bas » redonne les noms longs (BRIEF, CHKL, CHRT, KNBD) à qui les préfère. Libellés haut et bas plus gros : SET › AFFICHAGE › « Taille des libellés haut et bas », 100, 120 ou 140 %, par tablette ; les libellés des côtés ne changent pas. Threat display (RWR séparé) : quatre libellés par côté comme le vrai boîtier, avec PRIO (priorité) à gauche et SEP (séparation des cibles) à droite, allumés en vert quand la fonction est active, déplaçables et redimensionnables dans l'admin comme les autres. À savoir : les six libellés latéraux du threat display ont été resserrés pour faire la place ; si vous les aviez alignés sur un boîtier réel, replacez-les (admin › Tablette › RWR séparé › Personnaliser le RWR). Dans le Cockpit Builder, les touches B1 à B4 du CPD s'appellent maintenant BRF, CKL, CHT, KNB ; vos attributions ne changent pas. L'Eagle PAD garde ses noms. Le manuel et ses captures nomment encore les pages par leurs noms longs. Non prouvé en vol : l'effet de PRIO et SEP dans BMS et leurs voyants n'ont été vérifiés qu'en démonstration.",
+  "version": "1.0.0-beta.11.7",
+  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.7/BMS-Glass.exe",
+  "sha256": "f23e39763458e5e352105cafab0e8c516435a8a78477e57b530a77202a6538fd",
+  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.7/BMS-Glass-Setup-1.0.0-beta.11.7.exe",
+  "setup_sha256": "47f936d2076b1316fa9241d7aa8da55ae6ad2a047be2f357195136fe837a0827",
+  "notes": "1.0.0-beta.11.7 : Eagle PAD, touches du bas en trois lettres comme sur le CPD : BRF, COMM, CKL, CHT, KNB, SET ; dans SET › DISP, « Noms des touches du bas » redonne CHKL, CHRT et KNBD à qui les préfère ; COMM, FUEL, MPCD et TEWS ne changent pas. Mêmes noms partout : les messages de l'appli et les titres des pages disent BRF, CKL, CHT, KNB (par exemple « CKL › EMERGENCY »), sur le CPD comme sur le PAD. Manuels français et anglais repris avec les nouveaux noms ; leurs captures faites avant la 11.6 montrent encore BRIEF, CHKL, CHRT et KNBD sur le cadre. À savoir : dans le Cockpit Builder, les touches du PAD suivent, vos attributions ne changent pas ; avec l'option « noms longs », le cadre affiche CHKL alors que les messages et le manuel disent CKL.",
   "date": "2026-12-05",
   "changelog": [
+    {
+      "version": "1.0.0-beta.11.7",
+      "date": "2026-12-05",
+      "notes": "1.0.0-beta.11.7 : Eagle PAD, touches du bas en trois lettres comme sur le CPD : BRF, COMM, CKL, CHT, KNB, SET ; dans SET › DISP, « Noms des touches du bas » redonne CHKL, CHRT et KNBD à qui les préfère ; COMM, FUEL, MPCD et TEWS ne changent pas. Mêmes noms partout : les messages de l'appli et les titres des pages disent BRF, CKL, CHT, KNB (par exemple « CKL › EMERGENCY »), sur le CPD comme sur le PAD. Manuels français et anglais repris avec les nouveaux noms ; leurs captures faites avant la 11.6 montrent encore BRIEF, CHKL, CHRT et KNBD sur le cadre. À savoir : dans le Cockpit Builder, les touches du PAD suivent, vos attributions ne changent pas ; avec l'option « noms longs », le cadre affiche CHKL alors que les messages et le manuel disent CKL."
+    },
     {
       "version": "1.0.0-beta.11.6",
       "date": "2026-12-05",
@@ -201,14 +206,9 @@
       "version": "0.9.7-beta",
       "date": "2026-11-16",
       "notes": "Cercles de menace pilotés par le RWR (SEARCH / LAUNCH), DLINK sans AWACS"
-    },
-    {
-      "version": "0.9.6-beta",
-      "date": "2026-11-16",
-      "notes": "Page DOC à la place de l'EWS, TGT retiré, manuel 10 langues"
     }
   ],
-  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.6/BMS-Glass-Server-Setup-1.0.0-beta.11.6.exe",
-  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.6/bms-glass-server-linux-amd64",
-  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.6/bms-glass-server-linux-arm64"
+  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.7/BMS-Glass-Server-Setup-1.0.0-beta.11.7.exe",
+  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.7/bms-glass-server-linux-amd64",
+  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.7/bms-glass-server-linux-arm64"
 }
