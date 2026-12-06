@@ -1,12 +1,17 @@
 {
-  "version": "1.0.0-beta.11.8",
-  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.8/BMS-Glass.exe",
-  "sha256": "1f6202bc49b92d46d6f865cfbf9cf4a2a09b09ddb389c455d5d23d1e9a95b8da",
-  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.8/BMS-Glass-Setup-1.0.0-beta.11.8.exe",
-  "setup_sha256": "ebfe90763a1ae82eb5e99d6e6acf591738540a6c851b9765d5b85e371fd10a5e",
-  "notes": "1.0.0-beta.11.8 : manuels français et anglais, captures reprises. Les 239 captures montrent maintenant les noms actuels des touches (EFI, BRF, CKL, CHT, KNB), sur le CPD comme sur l'Eagle PAD. Rien d'autre ne change dans l'appli : cette version ne contient que les manuels. À savoir : quelques captures montrent encore un ancien nom à l'intérieur d'une page (par exemple « CHRT » dans un titre), et les captures de l'EFI en styles 1 et 2 antérieures à la 11.5 gardent leur ancien contenu ; les captures récentes placées à côté montrent l'état actuel.",
+  "version": "1.0.0-beta.11.9",
+  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.9/BMS-Glass.exe",
+  "sha256": "e6d19fac23ec051a7c4bd5288dae3ba22ac4bb73eb499c036168376f9b12eb5b",
+  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.9/BMS-Glass-Setup-1.0.0-beta.11.9.exe",
+  "setup_sha256": "4328033821e4a4653a42b3687a694f7ef12920aeca80373ce5df340f48198313",
+  "notes": "1.0.0-beta.11.9 : manuels français et anglais, dernières captures. Les trois captures de la page EFI en styles 1 et 2 sont refaites sur l'appli actuelle (aides du style 3 visibles), et la capture de SET › AFFICHAGE montre les noms actuels des touches. Rien d'autre ne change dans l'appli : cette version ne contient que les manuels.",
   "date": "2026-12-06",
   "changelog": [
+    {
+      "version": "1.0.0-beta.11.9",
+      "date": "2026-12-06",
+      "notes": "1.0.0-beta.11.9 : manuels français et anglais, dernières captures. Les trois captures de la page EFI en styles 1 et 2 sont refaites sur l'appli actuelle (aides du style 3 visibles), et la capture de SET › AFFICHAGE montre les noms actuels des touches. Rien d'autre ne change dans l'appli : cette version ne contient que les manuels."
+    },
     {
       "version": "1.0.0-beta.11.8",
       "date": "2026-12-06",
@@ -201,14 +206,9 @@
       "version": "0.9.9-beta",
       "date": "2026-11-16",
       "notes": "RWR : bandeaux contre-mesures, alerte SPIKE / LAUNCH"
-    },
-    {
-      "version": "0.9.8-beta",
-      "date": "2026-11-16",
-      "notes": "Graphismes TSD importés (.cpd), partage, format documenté"
     }
   ],
-  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.8/BMS-Glass-Server-Setup-1.0.0-beta.11.8.exe",
-  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.8/bms-glass-server-linux-amd64",
-  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.8/bms-glass-server-linux-arm64"
+  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.9/BMS-Glass-Server-Setup-1.0.0-beta.11.9.exe",
+  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.9/bms-glass-server-linux-amd64",
+  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.9/bms-glass-server-linux-arm64"
 }
