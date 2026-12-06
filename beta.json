@@ -1,12 +1,17 @@
 {
-  "version": "1.0.0-beta.11.7",
-  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.7/BMS-Glass.exe",
-  "sha256": "f23e39763458e5e352105cafab0e8c516435a8a78477e57b530a77202a6538fd",
-  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.7/BMS-Glass-Setup-1.0.0-beta.11.7.exe",
-  "setup_sha256": "47f936d2076b1316fa9241d7aa8da55ae6ad2a047be2f357195136fe837a0827",
-  "notes": "1.0.0-beta.11.7 : Eagle PAD, touches du bas en trois lettres comme sur le CPD : BRF, COMM, CKL, CHT, KNB, SET ; dans SET › DISP, « Noms des touches du bas » redonne CHKL, CHRT et KNBD à qui les préfère ; COMM, FUEL, MPCD et TEWS ne changent pas. Mêmes noms partout : les messages de l'appli et les titres des pages disent BRF, CKL, CHT, KNB (par exemple « CKL › EMERGENCY »), sur le CPD comme sur le PAD. Manuels français et anglais repris avec les nouveaux noms ; leurs captures faites avant la 11.6 montrent encore BRIEF, CHKL, CHRT et KNBD sur le cadre. À savoir : dans le Cockpit Builder, les touches du PAD suivent, vos attributions ne changent pas ; avec l'option « noms longs », le cadre affiche CHKL alors que les messages et le manuel disent CKL.",
-  "date": "2026-12-05",
+  "version": "1.0.0-beta.11.8",
+  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.8/BMS-Glass.exe",
+  "sha256": "1f6202bc49b92d46d6f865cfbf9cf4a2a09b09ddb389c455d5d23d1e9a95b8da",
+  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.8/BMS-Glass-Setup-1.0.0-beta.11.8.exe",
+  "setup_sha256": "ebfe90763a1ae82eb5e99d6e6acf591738540a6c851b9765d5b85e371fd10a5e",
+  "notes": "1.0.0-beta.11.8 : manuels français et anglais, captures reprises. Les 239 captures montrent maintenant les noms actuels des touches (EFI, BRF, CKL, CHT, KNB), sur le CPD comme sur l'Eagle PAD. Rien d'autre ne change dans l'appli : cette version ne contient que les manuels. À savoir : quelques captures montrent encore un ancien nom à l'intérieur d'une page (par exemple « CHRT » dans un titre), et les captures de l'EFI en styles 1 et 2 antérieures à la 11.5 gardent leur ancien contenu ; les captures récentes placées à côté montrent l'état actuel.",
+  "date": "2026-12-06",
   "changelog": [
+    {
+      "version": "1.0.0-beta.11.8",
+      "date": "2026-12-06",
+      "notes": "1.0.0-beta.11.8 : manuels français et anglais, captures reprises. Les 239 captures montrent maintenant les noms actuels des touches (EFI, BRF, CKL, CHT, KNB), sur le CPD comme sur l'Eagle PAD. Rien d'autre ne change dans l'appli : cette version ne contient que les manuels. À savoir : quelques captures montrent encore un ancien nom à l'intérieur d'une page (par exemple « CHRT » dans un titre), et les captures de l'EFI en styles 1 et 2 antérieures à la 11.5 gardent leur ancien contenu ; les captures récentes placées à côté montrent l'état actuel."
+    },
     {
       "version": "1.0.0-beta.11.7",
       "date": "2026-12-05",
@@ -201,14 +206,9 @@
       "version": "0.9.8-beta",
       "date": "2026-11-16",
       "notes": "Graphismes TSD importés (.cpd), partage, format documenté"
-    },
-    {
-      "version": "0.9.7-beta",
-      "date": "2026-11-16",
-      "notes": "Cercles de menace pilotés par le RWR (SEARCH / LAUNCH), DLINK sans AWACS"
     }
   ],
-  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.7/BMS-Glass-Server-Setup-1.0.0-beta.11.7.exe",
-  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.7/bms-glass-server-linux-amd64",
-  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.7/bms-glass-server-linux-arm64"
+  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.8/BMS-Glass-Server-Setup-1.0.0-beta.11.8.exe",
+  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.8/bms-glass-server-linux-amd64",
+  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.8/bms-glass-server-linux-arm64"
 }
