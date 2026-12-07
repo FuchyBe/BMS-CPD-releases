@@ -1,0 +1,32 @@
+# Announces a new version of BMS Glass in a Discord channel when beta.json changes version.
+# Needs the repository secret DISCORD_RELEASE_WEBHOOK (the webhook of the channel); without it, nothing is posted.
+name: Annonce Discord
+on:
+  push:
+    branches: [main]
+    paths: [beta.json]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: annonce-discord
+jobs:
+  annonce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          sparse-checkout: |
+            beta.json
+            .github/scripts
+      - name: Post the announcement
+        env:
+          DISCORD_RELEASE_WEBHOOK: ${{ secrets.DISCORD_RELEASE_WEBHOOK }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = push ] && git show HEAD~1:beta.json > /tmp/before.json 2>/dev/null; then
+            sh .github/scripts/annonce-discord.sh beta.json /tmp/before.json
+          else
+            sh .github/scripts/annonce-discord.sh beta.json
+          fi
