@@ -1,12 +1,17 @@
 {
-  "version": "1.0.0-beta.11.10",
-  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.10/BMS-Glass.exe",
-  "sha256": "836d8c697b25735f6a3d661728f6964ab76a88a7d81b2815e39d14e4785f9f2c",
-  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.10/BMS-Glass-Setup-1.0.0-beta.11.10.exe",
-  "setup_sha256": "6467cb909a7bb58f73cb4f2db1cc874bfb65e088dffe3be4bb2e28364a717307",
-  "notes": "1.0.0-beta.11.10 : New support links: Ko-fi and Discord. Nouveaux liens de soutien et d'aide. Soutenir le projet (Ko-fi) : https://ko-fi.com/fabianfuchs remplace l'ancien lien de dons. Rejoindre le Discord (aide, bugs, idées) : le serveur « Cross-Tell Sim Companion », https://discord.gg/DM8kzF3gJE. Les deux liens sont dans le menu de l'icône près de l'horloge, en bas de la barre latérale de l'administration et dans Aide & retours › Manuel, dans les dix langues.",
-  "date": "2026-12-06",
+  "version": "1.0.0-beta.11.11",
+  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.11/BMS-Glass.exe",
+  "sha256": "818b721443eeebedcd1ad2d3e96023f0f449045eddb67716b635e49e7e370432",
+  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.11/BMS-Glass-Setup-1.0.0-beta.11.11.exe",
+  "setup_sha256": "675971282be1af490ba5f3cf5f8c7863085727c223c0ece30a43e52244e57c99",
+  "notes": "Customisable threat display (admin, Tablet > RWR): each legend can be placed anywhere, resized, renamed or hidden; the threat that fires or locks is shown either as the LAUNCH / SPIKE banner or as a red line with its azimuth. / Threat display personnalisable (admin, Tablette > RWR) : chaque libellé se place où l'on veut, change de taille, de texte ou se masque ; menace qui tire ou verrouille en bandeau LAUNCH / SPIKE ou en trait rouge avec azimut.",
+  "date": "2026-12-07",
   "changelog": [
+    {
+      "version": "1.0.0-beta.11.11",
+      "date": "2026-12-07",
+      "notes": "Customisable threat display (admin, Tablet > RWR): each legend can be placed anywhere, resized, renamed or hidden; the threat that fires or locks is shown either as the LAUNCH / SPIKE banner or as a red line with its azimuth. / Threat display personnalisable (admin, Tablette > RWR) : chaque libellé se place où l'on veut, change de taille, de texte ou se masque ; menace qui tire ou verrouille en bandeau LAUNCH / SPIKE ou en trait rouge avec azimut."
+    },
     {
       "version": "1.0.0-beta.11.10",
       "date": "2026-12-06",
@@ -201,14 +206,9 @@
       "version": "0.9.11-beta",
       "date": "2026-11-16",
       "notes": "Dossier d'escadrille SQDN toujours en lecture seule : DEL masque un document sur ce PC seulement (une nouvelle version réapparaît). Admin › Kneeboard : réafficher les documents masqués. Manuel à jour."
-    },
-    {
-      "version": "0.9.10-beta",
-      "date": "2026-11-16",
-      "notes": "KNBD (ex-DOC) : PUBS / LIB / MSN. LIB = bibliothèque permanente (PERS) + dossier d'escadrille synchronisé (SQDN, Google Drive, OneDrive…). DEL et KEEP. Page Kneeboard dans l'admin. Manuel à jour."
     }
   ],
-  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.10/BMS-Glass-Server-Setup-1.0.0-beta.11.10.exe",
-  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.10/bms-glass-server-linux-amd64",
-  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.10/bms-glass-server-linux-arm64"
+  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.11/BMS-Glass-Server-Setup-1.0.0-beta.11.11.exe",
+  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.11/bms-glass-server-linux-amd64",
+  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.11/bms-glass-server-linux-arm64"
 }
