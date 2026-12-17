@@ -1,12 +1,17 @@
 {
-  "version": "1.0.0-beta.11.12",
-  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.12/BMS-Glass.exe",
-  "sha256": "ab43b0294e656c30303a6b4fa56d8709844910c00b3b82a382dfc47ac0544715",
-  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.12/BMS-Glass-Setup-1.0.0-beta.11.12.exe",
-  "setup_sha256": "32b8b53694aea8b825a466e3ec25fbb673c5fffc6d436f0d1f96a2a7210b4df3",
-  "notes": "Poste d'affichage (home cockpit à plusieurs PC) : un second ou un troisième PC ouvre le CPD ou l'Eagle PAD et le RWR sur ses écrans pendant que BMS Glass tourne sur le PC de BMS (admin, Système > Poste d'affichage). Libellés du haut et du bas du CPD : taille de 60 à 140 % par pas de 10 %. Touches gérées par Glass Forge quand il est installé.",
+  "version": "1.0.0-beta.11.13",
+  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.13/BMS-Glass.exe",
+  "sha256": "fffc87639b79b5584e3453a4a0a56ed6c4b5a4c5344e504961bf5c5ebdc8d801",
+  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.13/BMS-Glass-Setup-1.0.0-beta.11.13.exe",
+  "setup_sha256": "df4571768e66411505af8f8b243a66a414e3613f3fdeb7d91f08b7168889587c",
+  "notes": "Page SYS du CPD (deuxième touche du haut, à la place du HSI) : moteur, schéma carburant à deux circuits avec les bidons du briefing, hydraulique et EPU, configuration ; SET > AFFICHAGE redonne le HSI. Température de l'air sur l'EFI : OAT au sol, SAT en vol, bloc déplaçable dans l'admin. Points cibles en triangles sur la carte : d'après le briefing, ou à la main par un appui long sur FPLN.",
   "date": "2026-12-17",
   "changelog": [
+    {
+      "version": "1.0.0-beta.11.13",
+      "date": "2026-12-17",
+      "notes": "Page SYS du CPD (deuxième touche du haut, à la place du HSI) : moteur, schéma carburant à deux circuits avec les bidons du briefing, hydraulique et EPU, configuration ; SET > AFFICHAGE redonne le HSI. Température de l'air sur l'EFI : OAT au sol, SAT en vol, bloc déplaçable dans l'admin. Points cibles en triangles sur la carte : d'après le briefing, ou à la main par un appui long sur FPLN."
+    },
     {
       "version": "1.0.0-beta.11.12",
       "date": "2026-12-17",
@@ -201,15 +206,10 @@
       "version": "0.9.13-beta",
       "date": "2026-11-16",
       "notes": "Compatible iPad (Safari, Wi-Fi) : reconnu automatiquement, écran gardé allumé, clavier du CPD à la place du clavier système. Plein écran : Partager › Sur l'écran d'accueil. Option Tablette dans SET › AFFICHAGE. Manuel à jour."
-    },
-    {
-      "version": "0.9.12-beta",
-      "date": "2026-11-16",
-      "notes": "MFD en vue FILL : image agrandie pour que les libellés des OSB du MFD passent sous le cadre (vidéo TGP, réticule, distance et coordonnées gardés). MAG (R4) règle l'agrandissement selon la tablette : + R3 / − R5, MAG à nouveau enregistre. Manuel à jour."
     }
   ],
-  "notes_en": "Display station (home cockpit with several PCs): a second or third PC opens the CPD or the Eagle PAD and the RWR on its own monitors while BMS Glass runs on the PC of BMS (admin, System > Display station). First step: buttons wired to the second PC are not read yet.\nCPD top and bottom legends: size from 60 to 140 % in steps of 10 % (SET > DISPLAY).\nKeys managed by Glass Forge: when Glass Forge is installed it assigns the keys; Assign and Harmonize are greyed out in BMS Glass.",
-  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.12/BMS-Glass-Server-Setup-1.0.0-beta.11.12.exe",
-  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.12/bms-glass-server-linux-amd64",
-  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.12/bms-glass-server-linux-arm64"
+  "notes_en": "SYS page (CPD, second key of the top row, in place of the HSI): engine, fuel layout with its two circuits and the external tanks of the briefing, hydraulics and EPU, configuration. SET > DISPLAY gives the HSI display back.\nAir temperature on the EFI: OAT on the ground (briefing), SAT in flight (computed). The block can be moved, resized and hidden per style in the admin.\nTarget points as triangles on the map: from the action of the briefing, or by hand with a long press on FPLN.",
+  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.13/BMS-Glass-Server-Setup-1.0.0-beta.11.13.exe",
+  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.13/bms-glass-server-linux-amd64",
+  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.13/bms-glass-server-linux-arm64"
 }
