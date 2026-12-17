@@ -1,0 +1,45 @@
+# Signs a release of BMS Glass and puts it on main.
+# The release tool pushes the release (files + manifest, no signature) on the branch "a-signer", one commit ahead of
+# main. This workflow signs the manifest with the secret BMS_GLASS_SIGN_KEY, adds the signature, moves main forward
+# (manifest and signature arrive together), deletes the branch and posts the Discord announcement.
+name: Signature
+on:
+  push:
+    branches: [a-signer]
+permissions:
+  contents: write
+concurrency:
+  group: signature
+jobs:
+  signer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: a-signer
+          fetch-depth: 0
+      - name: Sign and publish
+        env:
+          BMS_GLASS_SIGN_KEY: ${{ secrets.BMS_GLASS_SIGN_KEY }}
+          DISCORD_RELEASE_WEBHOOK: ${{ secrets.DISCORD_RELEASE_WEBHOOK }}
+        run: |
+          set -eu
+          git fetch -q origin main
+          git merge-base --is-ancestor origin/main HEAD || { echo "a-signer is not ahead of main"; exit 1; }
+          # the scripts of main are used, never those of the branch being signed
+          git show origin/main:.github/scripts/signer.sh > "$RUNNER_TEMP/signer.sh"
+          git show origin/main:.github/scripts/annonce-discord.sh > "$RUNNER_TEMP/annonce.sh"
+          if ! git diff --quiet origin/main HEAD -- .github; then echo "a release must not change .github"; exit 1; fi
+          LIST=""
+          for M in beta.json stable.json; do
+            [ -f "$M" ] || continue
+            git diff --quiet origin/main HEAD -- "$M" || LIST="$LIST $M"
+          done
+          [ -n "$LIST" ] || { echo "no manifest changed: nothing to sign"; exit 1; }
+          git show origin/main:beta.json > "$RUNNER_TEMP/before.json" 2>/dev/null || true
+          sh "$RUNNER_TEMP/signer.sh" $LIST
+          for M in $LIST; do git add "$M.sig"; done
+          git -c user.name="BMS Glass" -c user.email=bms-cpd@users.noreply.github.com commit -qm "signature:$LIST"
+          git push -q origin HEAD:main
+          git push -q origin --delete a-signer
+          case "$LIST" in *beta.json*) sh "$RUNNER_TEMP/annonce.sh" beta.json "$RUNNER_TEMP/before.json" || echo "announcement not posted";; esac
