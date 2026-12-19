@@ -1,12 +1,17 @@
 {
-  "version": "1.0.0-beta.11.13",
-  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.13/BMS-Glass.exe",
-  "sha256": "fffc87639b79b5584e3453a4a0a56ed6c4b5a4c5344e504961bf5c5ebdc8d801",
-  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.13/BMS-Glass-Setup-1.0.0-beta.11.13.exe",
-  "setup_sha256": "df4571768e66411505af8f8b243a66a414e3613f3fdeb7d91f08b7168889587c",
-  "notes": "Page SYS du CPD (deuxième touche du haut, à la place du HSI) : moteur, schéma carburant à deux circuits avec les bidons du briefing, hydraulique et EPU, configuration ; SET > AFFICHAGE redonne le HSI. Température de l'air sur l'EFI : OAT au sol, SAT en vol, bloc déplaçable dans l'admin. Points cibles en triangles sur la carte : d'après le briefing, ou à la main par un appui long sur FPLN.",
-  "date": "2026-12-17",
+  "version": "1.0.0-beta.11.14",
+  "url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.14/BMS-Glass.exe",
+  "sha256": "fb632b68ca85f84ddf86db0ca18afcf4e4b5b207882f6ba998e0f888e1af9a2b",
+  "setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.14/BMS-Glass-Setup-1.0.0-beta.11.14.exe",
+  "setup_sha256": "6fdac2d55a7815c09c5d48bc40227a38bec04781733a629f9b991cd3eb6a8a7b",
+  "notes": "Bloc température de l'EFI (OAT / SAT) déplaçable et redimensionnable style par style : dans l'admin, Tablette › Affichage › Page EFI (STBY) du CPD, choisissez le style 1, 2 ou 3, puis réglez le décalage et la taille du bloc pour ce style seulement. Un réglage fait en 11.13 est repris dans les trois styles. À 100 %, le texte du bloc a la taille des autres indications du style.",
+  "date": "2026-12-19",
   "changelog": [
+    {
+      "version": "1.0.0-beta.11.14",
+      "date": "2026-12-19",
+      "notes": "Bloc température de l'EFI (OAT / SAT) déplaçable et redimensionnable style par style : dans l'admin, Tablette › Affichage › Page EFI (STBY) du CPD, choisissez le style 1, 2 ou 3, puis réglez le décalage et la taille du bloc pour ce style seulement. Un réglage fait en 11.13 est repris dans les trois styles. À 100 %, le texte du bloc a la taille des autres indications du style."
+    },
     {
       "version": "1.0.0-beta.11.13",
       "date": "2026-12-17",
@@ -201,15 +206,10 @@
       "version": "0.9.14-beta",
       "date": "2026-11-16",
       "notes": "Nouvel ordre des touches (en haut TSD · HSI · STBY · MFD · RWR, en bas BRIEF · CHKL · CHRT · KNBD · SET). Nouvelle administration claire / sombre. Fenêtre de mise à jour : notes, téléchargement avec progression, installation, redémarrage. Nettoyage et optimisations : MFD qui ne se figent plus, réglages MFD appliqués, réponses compressées."
-    },
-    {
-      "version": "0.9.13-beta",
-      "date": "2026-11-16",
-      "notes": "Compatible iPad (Safari, Wi-Fi) : reconnu automatiquement, écran gardé allumé, clavier du CPD à la place du clavier système. Plein écran : Partager › Sur l'écran d'accueil. Option Tablette dans SET › AFFICHAGE. Manuel à jour."
     }
   ],
-  "notes_en": "SYS page (CPD, second key of the top row, in place of the HSI): engine, fuel layout with its two circuits and the external tanks of the briefing, hydraulics and EPU, configuration. SET > DISPLAY gives the HSI display back.\nAir temperature on the EFI: OAT on the ground (briefing), SAT in flight (computed). The block can be moved, resized and hidden per style in the admin.\nTarget points as triangles on the map: from the action of the briefing, or by hand with a long press on FPLN.",
-  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.13/BMS-Glass-Server-Setup-1.0.0-beta.11.13.exe",
-  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.13/bms-glass-server-linux-amd64",
-  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.13/bms-glass-server-linux-arm64"
+  "notes_en": "EFI temperature block (OAT / SAT): it can now be moved and resized separately for each EFI style (1, 2, 3). In the admin, Tablet > Display > EFI (STBY) page of the CPD: pick the style, then set the shift and the size of the block for that style only. A setting made in 11.13 is carried over to the three styles. At 100 %, the text of the block now has the same size as the other readouts of the style.",
+  "server_setup_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.14/BMS-Glass-Server-Setup-1.0.0-beta.11.14.exe",
+  "server_linux_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.14/bms-glass-server-linux-amd64",
+  "server_linux_arm64_url": "https://raw.githubusercontent.com/FuchyBe/BMS-CPD-releases/main/v1.0.0-beta.11.14/bms-glass-server-linux-arm64"
 }
