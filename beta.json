@@ -1,0 +1,215 @@
+{
+  "version": "1.0.0-beta.11.20",
+  "url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.20/BMS-Glass.exe",
+  "sha256": "f62ddfc475a25e5c98906ece8be1741c3c491fe683f1c6930b96b932e1cfb36e",
+  "setup_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.20/BMS-Glass-Setup-1.0.0-beta.11.20.exe",
+  "setup_sha256": "bb8f22fcc8a9fab763c8d7b0cda256fc1b6ad67af9c463b490c922a3ddef07af",
+  "notes": "D'après les retours d'utilisateurs. Page SYS, carburant : la position du sélecteur FUEL QTY SEL n'est plus déduite. BMS ne la donne pas et une déduction peut être fausse en conditions réelles : l'avertissement « FUEL QTY SEL NOT NORM » et la ligne WINGS sont supprimés. Les aiguilles FWD et AFT sont affichées telles que la jauge les donne, et chaque circuit du schéma est rempli d'après son aiguille. Style de l'EFI : quand vous changez le style dans l'admin, toutes les tablettes le prennent aussitôt ; avant, une tablette qui avait déjà son propre style ignorait le changement. Un choix fait ensuite sur la tablette (SET › AFFICHAGE) l'emporte de nouveau. Les programmes se téléchargent désormais sur la page Releases du dépôt public ; la mise à jour automatique ne change pas.",
+  "date": "2026-12-23",
+  "changelog": [
+    {
+      "version": "1.0.0-beta.11.20",
+      "date": "2026-12-23",
+      "notes": "D'après les retours d'utilisateurs. Page SYS, carburant : la position du sélecteur FUEL QTY SEL n'est plus déduite. BMS ne la donne pas et une déduction peut être fausse en conditions réelles : l'avertissement « FUEL QTY SEL NOT NORM » et la ligne WINGS sont supprimés. Les aiguilles FWD et AFT sont affichées telles que la jauge les donne, et chaque circuit du schéma est rempli d'après son aiguille. Style de l'EFI : quand vous changez le style dans l'admin, toutes les tablettes le prennent aussitôt ; avant, une tablette qui avait déjà son propre style ignorait le changement. Un choix fait ensuite sur la tablette (SET › AFFICHAGE) l'emporte de nouveau. Les programmes se téléchargent désormais sur la page Releases du dépôt public ; la mise à jour automatique ne change pas."
+    },
+    {
+      "version": "1.0.0-beta.11.19",
+      "date": "2026-12-21",
+      "notes": "Page SYS, bloc carburant, d'après les retours d'un utilisateur. Corrigé : « FUEL QTY SEL NOT NORM » s'affichait en permanence et les réservoirs restaient vides, parce que les aiguilles FWD et AFT étaient lues dix fois trop grandes. Les valeurs FWD / AFT sont maintenant celles de la jauge, les circuits se remplissent, et l'avertissement ne paraît plus que si le sélecteur n'est pas sur NORM. Le total est maintenant celui du totaliseur de la jauge du cockpit. AIR REFUEL indique ON GROUND au sol, où le voyant AR / NWS signale la roulette de nez. Pas encore vérifié en vol de notre côté : vos retours sont bienvenus."
+    },
+    {
+      "version": "1.0.0-beta.11.18",
+      "date": "2026-12-21",
+      "notes": "Couleurs de nuit de l'EFI, à la demande d'un utilisateur : sur la page EFI, la touche D/N (en haut à droite, R1) remplace le ciel bleu et le sol brun de l'horizon par des couleurs très sombres, pour ne pas éblouir de nuit. Symboles, chiffres et échelles gardent leurs couleurs. Styles 1 et 3. Le choix est gardé sur chaque tablette, et la touche peut être retirée dans l'admin (éléments affichés de la page EFI)."
+    },
+    {
+      "version": "1.0.0-beta.11.17",
+      "date": "2026-12-21",
+      "notes": "D'après les retours d'un utilisateur, sur l'horizon de l'EFI style 1. Barres ILS : chaque barre est maintenant plus courte que la course de l'autre ; à pleine échelle, la barre GS passe au-delà du bout de la barre LOC, comme sur l'ADI de BMS. Une barre arrivée en butée (écart égal ou supérieur à la pleine échelle) est tracée en pointillés. Les échelles GS et LOC sont agrandies d'un tiers. Jauge AOA : redessinée comme celle du panneau central, un bloc étroit de la taille de l'échelle GS où l'échelle (−5 à +32°, colorée de 9 à 17°) défile derrière un trait blanc fixe."
+    },
+    {
+      "version": "1.0.0-beta.11.16",
+      "date": "2026-12-20",
+      "notes": "Correction d'après un retour d'utilisateur, EFI en approche ILS : le losange LOC ne dépassait jamais la moitié de son échelle. Sa pleine échelle est maintenant de ±5° (la moitié de la limite d'écart du HSI) : il arrive en butée en même temps que la barre de l'ADI de BMS. Le losange GS (±1°) et la barre d'écart du HSI (±10°) ne changent pas. Vos retours d'approches réelles sont bienvenus."
+    },
+    {
+      "version": "1.0.0-beta.11.15",
+      "date": "2026-12-20",
+      "notes": "Corrections d'après un retour d'utilisateur. EFI : les losanges GS et LOC restaient au centre en approche ILS ; ils suivent maintenant le glideslope et le localizer. HSI : la barre d'écart de route (TACAN, NAV) restait en butée en s'éloignant de la balise ; c'est corrigé, et son échelle suit la pleine échelle annoncée par BMS. Ruban AOA (EFI style 1) : de −5 à +32°, coloré de 9 à 17° comme sur l'avion (ambre de 9 à 12°, vert de 12 à 14°, rouge de 14 à 17°). Pas encore vérifié en vol de notre côté : vos retours sont bienvenus."
+    },
+    {
+      "version": "1.0.0-beta.11.14",
+      "date": "2026-12-19",
+      "notes": "Bloc température de l'EFI (OAT / SAT) déplaçable et redimensionnable style par style : dans l'admin, Tablette › Affichage › Page EFI (STBY) du CPD, choisissez le style 1, 2 ou 3, puis réglez le décalage et la taille du bloc pour ce style seulement. Un réglage fait en 11.13 est repris dans les trois styles. À 100 %, le texte du bloc a la taille des autres indications du style."
+    },
+    {
+      "version": "1.0.0-beta.11.13",
+      "date": "2026-12-17",
+      "notes": "Page SYS du CPD (deuxième touche du haut, à la place du HSI) : moteur, schéma carburant à deux circuits avec les bidons du briefing, hydraulique et EPU, configuration ; SET > AFFICHAGE redonne le HSI. Température de l'air sur l'EFI : OAT au sol, SAT en vol, bloc déplaçable dans l'admin. Points cibles en triangles sur la carte : d'après le briefing, ou à la main par un appui long sur FPLN."
+    },
+    {
+      "version": "1.0.0-beta.11.12",
+      "date": "2026-12-17",
+      "notes": "Poste d'affichage (home cockpit à plusieurs PC) : un second ou un troisième PC ouvre le CPD ou l'Eagle PAD et le RWR sur ses écrans pendant que BMS Glass tourne sur le PC de BMS (admin, Système > Poste d'affichage). Libellés du haut et du bas du CPD : taille de 60 à 140 % par pas de 10 %. Touches gérées par Glass Forge quand il est installé."
+    },
+    {
+      "version": "1.0.0-beta.11.11",
+      "date": "2026-12-07",
+      "notes": "Customisable threat display (admin, Tablet > RWR): each legend can be placed anywhere, resized, renamed or hidden; the threat that fires or locks is shown either as the LAUNCH / SPIKE banner or as a red line with its azimuth. / Threat display personnalisable (admin, Tablette > RWR) : chaque libellé se place où l'on veut, change de taille, de texte ou se masque ; menace qui tire ou verrouille en bandeau LAUNCH / SPIKE ou en trait rouge avec azimut."
+    },
+    {
+      "version": "1.0.0-beta.11.10",
+      "date": "2026-12-06",
+      "notes": "1.0.0-beta.11.10 : New support links: Ko-fi and Discord. Nouveaux liens de soutien et d'aide. Soutenir le projet (Ko-fi) : https://ko-fi.com/fabianfuchs remplace l'ancien lien de dons. Rejoindre le Discord (aide, bugs, idées) : le serveur « Cross-Tell Sim Companion », https://discord.gg/DM8kzF3gJE. Les deux liens sont dans le menu de l'icône près de l'horloge, en bas de la barre latérale de l'administration et dans Aide & retours › Manuel, dans les dix langues."
+    },
+    {
+      "version": "1.0.0-beta.11.9",
+      "date": "2026-12-06",
+      "notes": "1.0.0-beta.11.9 : manuels français et anglais, dernières captures. Les trois captures de la page EFI en styles 1 et 2 sont refaites sur l'appli actuelle (aides du style 3 visibles), et la capture de SET › AFFICHAGE montre les noms actuels des touches. Rien d'autre ne change dans l'appli : cette version ne contient que les manuels."
+    },
+    {
+      "version": "1.0.0-beta.11.8",
+      "date": "2026-12-06",
+      "notes": "1.0.0-beta.11.8 : manuels français et anglais, captures reprises. Les 239 captures montrent maintenant les noms actuels des touches (EFI, BRF, CKL, CHT, KNB), sur le CPD comme sur l'Eagle PAD. Rien d'autre ne change dans l'appli : cette version ne contient que les manuels. À savoir : quelques captures montrent encore un ancien nom à l'intérieur d'une page (par exemple « CHRT » dans un titre), et les captures de l'EFI en styles 1 et 2 antérieures à la 11.5 gardent leur ancien contenu ; les captures récentes placées à côté montrent l'état actuel."
+    },
+    {
+      "version": "1.0.0-beta.11.7",
+      "date": "2026-12-05",
+      "notes": "1.0.0-beta.11.7 : Eagle PAD, touches du bas en trois lettres comme sur le CPD : BRF, COMM, CKL, CHT, KNB, SET ; dans SET › DISP, « Noms des touches du bas » redonne CHKL, CHRT et KNBD à qui les préfère ; COMM, FUEL, MPCD et TEWS ne changent pas. Mêmes noms partout : les messages de l'appli et les titres des pages disent BRF, CKL, CHT, KNB (par exemple « CKL › EMERGENCY »), sur le CPD comme sur le PAD. Manuels français et anglais repris avec les nouveaux noms ; leurs captures faites avant la 11.6 montrent encore BRIEF, CHKL, CHRT et KNBD sur le cadre. À savoir : dans le Cockpit Builder, les touches du PAD suivent, vos attributions ne changent pas ; avec l'option « noms longs », le cadre affiche CHKL alors que les messages et le manuel disent CKL."
+    },
+    {
+      "version": "1.0.0-beta.11.6",
+      "date": "2026-12-05",
+      "notes": "1.0.0-beta.11.6 : CPD, touches du bas en trois lettres : BRF (briefing), CKL (checklists), CHT (cartes), KNB (kneeboard), SET ; dans SET › AFFICHAGE, « Noms des touches du bas » redonne les noms longs (BRIEF, CHKL, CHRT, KNBD) à qui les préfère. Libellés haut et bas plus gros : SET › AFFICHAGE › « Taille des libellés haut et bas », 100, 120 ou 140 %, par tablette ; les libellés des côtés ne changent pas. Threat display (RWR séparé) : quatre libellés par côté comme le vrai boîtier, avec PRIO (priorité) à gauche et SEP (séparation des cibles) à droite, allumés en vert quand la fonction est active, déplaçables et redimensionnables dans l'admin comme les autres. À savoir : les six libellés latéraux du threat display ont été resserrés pour faire la place ; si vous les aviez alignés sur un boîtier réel, replacez-les (admin › Tablette › RWR séparé › Personnaliser le RWR). Dans le Cockpit Builder, les touches B1 à B4 du CPD s'appellent maintenant BRF, CKL, CHT, KNB ; vos attributions ne changent pas. L'Eagle PAD garde ses noms. Le manuel et ses captures nomment encore les pages par leurs noms longs. Non prouvé en vol : l'effet de PRIO et SEP dans BMS et leurs voyants n'ont été vérifiés qu'en démonstration."
+    },
+    {
+      "version": "1.0.0-beta.11.5",
+      "date": "2026-12-03",
+      "notes": "1.0.0-beta.11.5 : page EFI du CPD, éléments au choix. Dans l'admin (Tablette › Affichage › Page EFI (STBY) du CPD › Éléments affichés sur la page EFI), un onglet par style et une case par élément : décochez ce qui ne vous sert pas ; chaque style garde ses propres choix, et la tablette change tout de suite, même en vol. Les touches suivent l'élément : sans la case HDG, la case CRS ou le calage, leurs touches +/− disparaissent et n'envoient plus rien, boutons physiques compris (de même LIST et AOA en style 1, RNG et MAP en style 2) ; l'horizon et la touche de mode restent toujours. Style de l'EFI choisi sur la tablette : SET › AFFICHAGE › Page EFI › Style (1, 2 ou 3), appliqué tout de suite, même en vol ; chaque tablette garde le sien et l'admin ne donne plus que le style de départ. Les styles 1 et 2 reprennent les aides du style 3 : voyants OM / MM, BINGO, vitesse sol (style 1), vent estimé, radiosonde sur fond jaune sous l'ALOW de votre DTC, flèche pleine sur la source utilisée et ligne TCN, HDG ou CRS encadré (le dernier réglé), XXX.X sur fond rouge et aiguille creuse qui tourne sans réception. Changements visibles : en style 1 les voyants OM / MM passent de l'horizon au bandeau du haut ; en style 2 la radiosonde suit l'ALOW de la DTC (l'ancien seuil de 500 ft reste sans DTC lue). Non prouvé en vol : le canal TACAN, les voyants OM / MM et le drapeau de non-réception n'ont été vérifiés qu'avec des états simulés."
+    },
+    {
+      "version": "1.0.0-beta.11.4",
+      "date": "2026-12-03",
+      "notes": "1.0.0-beta.11.4 : la page STBY du CPD s'appelle EFI, quel que soit son style (rien ne change pour l'Eagle PAD). Nouveau style 3, à choisir dans l'admin (Tablette › Affichage) : écran de vol sur les deux tiers (horizon, rubans de vitesse et d'altitude, variomètre, radiosonde, calage, échelles GS / LOC en mode ILS, ligne −2,5° et crochet d'incidence train sorti) et HSI en dessous (blocs ILS, NAV et TCN, heure, vent estimé) ; flèche pleine sur la source utilisée, distance XXX.X sur fond rouge et aiguille qui tourne sans réception, HDG ou CRS encadré, TO / FROM, voyants OM / MM, radiosonde en jaune sous l'ALOW de la DTC, vitesse sol, BINGO. Affichage automatique : la page EFI s'affiche quand vous sortez le train en vol et la page précédente revient quand vous le rentrez (option de chaque tablette, SET › AFFICHAGE, sur ON au départ, pour les trois styles). Limites : la fréquence ILS est celle de la DTC, le vent est une estimation. Non prouvé en vol : canal TACAN, voyants OM / MM, drapeau de non-réception et déclenchement par le vrai train, vérifiés avec des états simulés."
+    },
+    {
+      "version": "1.0.0-beta.11.3",
+      "date": "2026-12-02",
+      "notes": "1.0.0-beta.11.3 : RWR séparé « Threat display » — chaque libellé se déplace et change de taille depuis l'admin (la zone tactile suit) ; ALT remplace ALOW ; CHAF et FLAR en vert, en jaune quand BMS allume son voyant de niveau bas, en rouge à 0 ; libellé ECM OFF dans la couleur de votre choix, XMT en vert quand le brouilleur émet. SYS a deux nouvelles sous-pages (PREV / NEXT, ou SYS de nouveau) : DISP (ce que tire chaque commande de largage, les six programmes de votre DTC, les quantités bingo) et DISP - VIEW (emplacements des lance-leurres remplis par les compteurs réels de BMS) ; ce que BMS ne donne pas se règle dans l'admin. Non prouvé en vol : XMT avec le vrai brouilleur et les voyants de niveau bas ont été vérifiés avec des états simulés ; les intervalles des programmes sont lus en millièmes de seconde, à confirmer contre le DED."
+    },
+    {
+      "version": "1.0.0-beta.11.2",
+      "date": "2026-12-01",
+      "notes": "1.0.0-beta.11.2 : RWR séparé — nouvelle forme « Threat display » avec trois pages (TAC : cadran des menaces ; SYS : état du RWR, des leurres et de l'ECM ; TST : autotest, rechargement des bases, mire d'écran) ; les libellés HOFF, LNCH, UNK, SRCH, ALOW, PWR, MODE et TGT SEP appuient sur les touches RWR de BMS (F-16) et servent de voyants ; la page RWR des tablettes ne change pas. Cockpit Builder — nouvel onglet « RWR threat display » : une touche du clavier ou un bouton de joystick pour chaque libellé, page et test. Page STBY (style 2) — heure Zulu de BMS et heure locale du théâtre en haut de l'écran de vol. Contrôleur — message clair si l'on colle l'invitation des consoles (BGC1-) à la place de l'invitation pilote (BGP1-). Non prouvé en vol : l'effet des commandes du threat display dans BMS, ses voyants et l'écoute du clavier et du joystick pour le nouvel onglet n'ont été vérifiés qu'en démonstration."
+    },
+    {
+      "version": "1.0.0-beta.11.1",
+      "date": "2026-11-30",
+      "notes": "1.0.0-beta.11.1 : Relief du datalink — le relief de la Corée était lu puis refusé par la vérification ; il est maintenant accepté et le masquage par le terrain fonctionne (règle valable pour tous les théâtres). Mise à jour — une mise à jour lancée dans les 30 secondes après le démarrage échouait au premier essai ; corrigé. Page STBY (style 1) — la liste des points reste écrite en entier (points passés grisés, ETA --:--:--), la ligne du point sélectionné est en bleu, et le haut de la page affiche l'heure Zulu de BMS et l'heure locale du théâtre quand ses fichiers donnent le fuseau. Non prouvé en vol : le relief n'a été vérifié qu'en rejouant les fichiers de terrain de la Corée hors vol ; la lecture du fuseau n'a pas été vérifiée sur une installation réelle (sans fuseau trouvé, seule l'heure Zulu s'affiche)."
+    },
+    {
+      "version": "1.0.0-beta.11",
+      "date": "2026-11-30",
+      "notes": "1.0.0-beta.11 : Datalink réaliste seul (l'image « tout voir » est supprimée) : balayage radar, identification après deux balayages, portée selon le type d'avion, et relief — un ennemi ou un ami caché par le terrain n'est plus affiché, sauf relais par un AWACS ou un ravitailleur ami. Cockpit Builder (admin, Tablette › Cockpit Builder) : libellés des touches et indications de la carte déplaçables, et écran non tactile piloté entièrement par les touches du cadre (menus, listes, documents, PDC par ACK puis WILCO / UNABLE). RWR en écran séparé sur un autre moniteur du PC (rond ou carré, réglable) ; les pages RWR et TEWS des tablettes ne changent pas. Page STBY du CPD refaite (modes sur L3, bandeau moteur avec couleurs d'alerte, liste des points avec TOS et ETA) et style 2 en option : écran de vol au-dessus de la rose de cap sur la carte. Allumage de la tablette avec l'avion (interrupteur batterie ou MFD), écran de démarrage (option, 20 s) et image de démarrage. Page MFD : L1 alterne MFD gauche / droit. Non prouvé en vol : le relief avec les fichiers réels de BMS, le relais par ravitailleur, la lecture de l'interrupteur batterie et des génératrices, et le code Windows (fenêtre RWR, joystick, clavier, RTT), vérifiés seulement en mode démo ou par relecture ; merci de signaler tout défaut."
+    },
+    {
+      "version": "1.0.0-beta.10",
+      "date": "2026-11-29",
+      "notes": "1.0.0-beta.10 : Eagle PAD — le plan de vol s'affiche par défaut en symbologie MPCD (route et triangles jaunes, numéro dans le triangle, triangle vide pour le point actif) avec la numérotation F-15 « B, 1, 2… » ; les deux se règlent dans l'administration (Tablette › Affichage) ou sur la tablette, et les pages de saisie gardent les numéros de BMS (avec « B », le PAD affiche un cran de moins que BMS). Cadre physique : chaque bouton du cadre CPD ou PAD peut recevoir une touche de clavier ou un bouton de joystick. Macros joystick : un bouton envoie plusieurs commandes BMS à l'appui et au relâchement, avec proposition de touches libres. Administration réorganisée par usage : 8 entrées, onglets, recherche de réglage (Ctrl K), QR code en fenêtre. Bouton RTT ON/OFF sur l'accueil, avec lancement en même temps que la tablette (option). Option « sans cadre dessiné » avec décalage et taille de l'image. Diagnostic tactile (SET › SYSTÈME › DIAG, code 1098) avec journal à joindre au signalement. TOLD du F-15C étalonné sur des mesures en vol puis affiné par tes décollages et atterrissages ; altitude, chaleur et piste mouillée restent extrapolées. Carte de fond : DIM jusqu'à 10 %. Liaison console (contrat v29) : PDC annulée par le contrôleur retirée de la tablette, indicatif refusé signalé. Manuels français et anglais à jour ; les autres langues gardent l'ancien manuel et reçoivent les nouveaux textes en anglais jusqu'à la 1.0. Non prouvé en vol : lecture du joystick et du clavier, lancement du RTT, écran étendu avec image décalée (code Windows vérifié par relecture seulement)."
+    },
+    {
+      "version": "1.0.0-beta.9",
+      "date": "2026-11-25",
+      "notes": "1.0.0-beta.9 : couleurs Link 16 comme dans l'avion — les équipiers de ton vol en bleu, tous les autres amis en vert (ennemis rouges, inconnus jaunes). Les avions au sol (parqués ou au roulage) ne sont plus affichés sur le TSD et le SIT, sauf ton vol et les membres du groupe d'escadrille ; plus aucun contact ni étiquette sous les touches et les lignes d'information. Audit complet de l'appli : SET en trois onglets (AFFICHAGE, ESCADRILLE, SYSTÈME), les réglages de l'hôte sont dans l'administration seulement (langue, avion, cartes, rangs, transport, console) ; RFSH et NITE partout ; une touche grisée est sans effet ; petite barre sous les touches à appui long ; libellés de touches sur fond noir, indications du TSD sur fond noir à 70 % ; défilement de la liste des checklists ; BACK sur la page EMER ; touches PDC et DTC toujours visibles (grisées quand il n'y a rien à ouvrir). Administration, carte Contrôleur : un seul bouton Connecter / Déconnecter qui vérifie la liaison, la clé reste dans son champ pendant la session. Stabilité : une erreur de dessin ne fige plus la page (elle se relance seule), reprise sans rechargement après une coupure du PC, envoi des touches vers BMS protégé contre un blocage, la fenêtre de l'écran étendu n'est plus relancée au changement d'interface, flux de BMS muet sans reconnexions en rafale. Urgence : levée à la fin de mission. Textes français et anglais relus ; manuels français et anglais refaits (démarrage rapide, procédures pas à pas, dépannage, glossaire) avec les captures dans chaque langue. À confirmer en vol (retours bienvenus) : couleurs en vol à plusieurs, disparition et retour des avions au décollage et à l'atterrissage, relief de l'aide à l'urgence, écran étendu au changement d'interface."
+    },
+    {
+      "version": "1.0.0-beta.8",
+      "date": "2026-11-24",
+      "notes": "1.0.0-beta.8 : DLINK réaliste sur le TSD et le SIT — mon vol en vert, les autres amis en bleu dans un rayon réglable (50 NM par défaut) et par catégorie, les ennemis seulement s'ils sont vus par un AWACS en vol, sinon par les radars de veille au sol, sinon aucun ; AWACS et ravitailleurs toujours visibles ; mode TOUT pour l'entraînement ; réglages sur la carte DLINK de l'administration. Nouvelle norme d'étiquettes, seul format désormais : indicatif abrégé (FA61), type court, altitude sur deux chiffres, détail adapté au zoom et au recouvrement, étiquettes stabilisées (plus de clignotement). Cible verrouillée affichée (crochets TGT, trait vers la cible) et partagée avec l'escadrille ; verrouillages des équipiers en pointillé. Console BMS Glass Controller : cible prioritaire désignée par le contrôleur (losange orange, si l'avion est dans ton image datalink), image retenue (PICTURE WITHHELD) tant que le package n'est pas authentifié, option PDC coupée côté console = « en attente » avec nouvel essai automatique. Nouvelle page BRIEF › PTS : points de précision et steerpoints de la DTC, lisibles sur la tablette ; saisie d'un point depuis la tablette et 9-line → PTS (écriture dans la DTC expérimentale, désactivée par défaut, rien n'est écrit sans SAVE). Écran étendu : correction d'un blocage de la couche tactile qui rendait l'écran noir, avec récupération automatique et journal. Lecture automatique du plan Link 16 de la mission. À confirmer en vol (retours bienvenus) : amis en vert sur un vol à plusieurs, radars de veille au sol, écriture dans la DTC ; la correction de l'écran noir n'a été confirmée que sur un vol."
+    },
+    {
+      "version": "1.0.0-beta.7.4",
+      "date": "2026-11-23",
+      "notes": "1.0.0-beta.7.4 : liaison avec la console BMS Glass Controller (optionnelle : sans invitation, aucun appel réseau) — l'invitation du contrôleur se colle une fois dans SET › ESCADRILLE › Glass Controller ; PDC sur le CPD et le PAD : bandeau déplaçable avec ACK (« reçu »), puis la clairance avec WILCO ou UNABLE, rangée sous BRIEF › PDC ; une révision remplace la précédente, la réponse du leader vaut pour le flight, et une réponse donnée hors ligne part au retour de la liaison ; urgences transmises à la console, mention GCI ONLINE sur la page URGENCE quand un contrôleur GCI/AWACS est en poste ; fichiers .cpd de la console acceptés ; BMS-Glass-Diag : enregistreur de perfs (décollages et atterrissages F-15C / F-16 dans bms-glass-perfs.xlsx, protocole guidé, bouton ARRÊT COMPLET) ; manuels FR et EN à jour."
+    },
+    {
+      "version": "1.0.0-beta.7.3",
+      "date": "2026-11-22",
+      "notes": "1.0.0-beta.7.3 : l'écran de la tablette reste allumé pendant l'utilisation — tout de suite en USB ou via le relais d'escadrille, dès le premier toucher en Wi-Fi direct — plus besoin d'être en plein écran ; le maintien est repris automatiquement quand tu reviens sur la page."
+    },
+    {
+      "version": "1.0.0-beta.7.2",
+      "date": "2026-11-22",
+      "notes": "1.0.0-beta.7.2 : vue PED sur la page MFD du CPD — la recopie du MFD au-dessus d'un bandeau EFIS + mini-carte, façon piédestal : EFIS plein cadre (horizon, vitesse, altitude, baro, cap, bille), mini-carte TSD avec portée réglable de 10 à 80 NM (un appui dessus ouvre le TSD), MFD étendu avec FILL/zoom ; sélection du MFD gauche/droit en petit menu sur l'OSB du haut ; la fenêtre de l'appli s'ouvre désormais à une taille qui affiche tous les éléments."
+    },
+    {
+      "version": "1.0.0-beta.7.1",
+      "date": "2026-11-22",
+      "notes": "1.0.0-beta.7.1 : à l'ouverture, la fenêtre de l'administration affiche tous les éléments (dimensionnée 1480 × 1020, réduite et centrée sur les écrans plus petits) ; BMS-Glass-Diag profite du même ajustement."
+    },
+    {
+      "version": "1.0.0-beta.7",
+      "date": "2026-11-22",
+      "notes": "1.0.0-beta.7 : relief dans la page URGENCE (terrains classés selon les crêtes sur le trajet, garde de 1 000 ft, mention RELIEF, cap d'éjection vers les directions amies dégagées) ; PAD : textes COMM, TOLD et CHKL enfin lisibles (parité avec le CPD) avec touches TXT + / − (MORE, 80-130 %) et bandeaux d'urgence agrandis (réglables 75-150 % dans SET › AFFICHAGE, CPD et PAD) ; mises à jour signées (Ed25519) avec popup Mettre à jour / Rejeter ; anti-écran noir : la tablette se recharge seule si l'affichage se fige, l'admin signale les tablettes muettes et relance la fenêtre de l'écran étendu ; alertes horloge du PC décalée et dossiers sous OneDrive/Dropbox ; serveur d'escadrille durci (plafonds de connexions) ; démo du PAD en briefing F-15C ESCORT."
+    },
+    {
+      "version": "1.0.0-beta.6",
+      "date": "2026-11-21",
+      "notes": "1.0.0-beta.6 : page URGENCE sur le CPD et le PAD — MAYDAY / PAN PAN, carte + checklist d'urgence, terrains atteignables classés (High Key 7 000 ft, EPU), cap d'éjection vers la zone amie, météo du terrain, annulation / rétrogradation à l'appui long ; halo clignotant et route de dégagement d'un équipier en urgence chez toute l'escadrille (désactivable) ; options TSD : étiquettes tactiques en angels, LBL en menu de filtres par type, symbologie à l'appui long FPLN, filtres datalink à l'appui long GRP, anneaux BULLS 200/800 NM ; CDI du HSI corrigé (il était en miroir) ; ton propre avion n'apparaît plus sur le DLINK AWACS ; détection des écrans rafraîchie automatiquement avec bouton Revérifier."
+    },
+    {
+      "version": "1.0.0-beta.5",
+      "date": "2026-11-21",
+      "notes": "1.0.0-beta.5 : sécurité — appairage des tablettes (QR code sur l'Accueil ou autorisation en un clic sur le PC, révocation possible), API locale durcie, phrase secrète visible sur le PC seulement, mises à jour verrouillées ; import/export .fbbmiss (plan de mission tiers en calque : kill box, CAP, corridors, cibles, menaces, FLOT bicolore avec côté ennemi automatique, droits auteur/leader/adjoint) ; export OpenKneeboard en option (DATACARD, TOLD, comm ladder en PNG pour la VR) ; nouveautés affichées avant chaque mise à jour ; message clair si BMS n'est pas en 4.38.x ; manuels FR et EN à jour."
+    },
+    {
+      "version": "1.0.0-beta.4",
+      "date": "2026-11-19",
+      "notes": "1.0.0-beta.4 : Eagle PAD — TOLD F-15C (modèle physique recalé sur tes vols, ESTIMÉ tant qu'il manque des mesures, alertes 50 % / 80 % de la piste), page KNBD, SET complet, FUEL en schéma du F-15C avec playtime, carburant par steerpoint et touche BINGO, TEWS et COMM refaites, plan de vol MAGENTA ; le groupe devient l'Escadrille ; rôle A/A d'office pour le F-15C ; carburant et TOLD selon l'avion du briefing, avertissement si le briefing ne correspond pas à la tablette ; checklists plus lisibles ; arrêt sur la piste reconnu même avec du vent ; manuels anglais à jour ; nouveau BMS-Glass-Diag."
+    },
+    {
+      "version": "1.0.0-beta.3",
+      "date": "2026-11-19",
+      "notes": "1.0.0-beta.3 : Eagle PAD — cadre 7·7·6·4 comme le vrai PAD (boutons du CPD, libellés alignés en lettres droites), BRT et DIM ±, plein écran par appui long ; SIT en couches FLY / DISP (ou bandeau DISP en option), RNG à droite, RING à la place de MARK, carte plus grande, MAP BLANK sombre ; BRF, COMM, CHKL, CHRT, SET et MPCD sur les touches du PAD ; manuel mis à jour."
+    },
+    {
+      "version": "1.0.0-beta.2",
+      "date": "2026-11-19",
+      "notes": "1.0.0-beta.2 : nouveau nom BMS Glass (l'installateur remplace BMS-CPD et reprend tes réglages) ; Eagle PAD F-15C dans le même programme ; destinataires (tous, A/A, A/G, mon vol) et rangs flight / escadrille / COMAO ; BMS Glass Server (serveur d'escadrille installable : service Windows, page d'administration, Linux, Docker) ; checklists par avion et par block (F-15C, F-16 40-52 ou 52+) ; keyfiles par avion et Harmoniser (Alternative Launcher) ; COMM : noms de tes presets ; cadence des MFD alignée sur BMS ; User.cfg : bloc du Launcher respecté ; manuel FR et manuel du serveur."
+    },
+    {
+      "version": "0.9.25",
+      "date": "2026-11-17",
+      "notes": "0.9.25-beta : TOLD — choix des terrains DÉP/ARR et des pistes (designs A, B, C) ; couches tactiques INDIV/ESC/COMAO : transférer = déplacer, sauvegarde par vol, effacement en fin de mission, rappel depuis DOCS › LYR TAC, conservation réglable dans l'admin ; checklists : RST ALL et remise à zéro en fin de mission ; correction : gel possible du partage en changeant le mode du serveur pendant une COMAO."
+    },
+    {
+      "version": "0.9.24",
+      "date": "2026-11-17",
+      "notes": "0.9.24-beta : serveur d'escadrille en IP directe (case dans l'admin ou bmscpd -relay sur un serveur dédié, jeton + empreinte, annonce automatique, VPN détecté) ; DLINK GRP (positions à l'estime, MON ÉTAT, joker/bingo/winchester) avec le serveur ; COMAO (code + phrase, pousser au vol, couches ESC/COMAO, promouvoir, fin = effacement) ; LNK par canal."
+    },
+    {
+      "version": "0.9.23",
+      "date": "2026-11-17",
+      "notes": "0.9.23-beta : fiabilité du partage de groupe (vraies limites ntfy.sh, refus avant envoi, file d'envoi, reprise sans perte, reconnexion au réveil et au changement de réseau), bandeau LNK, documents par référence, plafonds de taille par type ; objets du groupe modifiés en local jusqu'à ENVOYER LA MODIF, suppression pour tous réservée au créateur ; mesures TOLD séparées par type d'avion."
+    },
+    {
+      "version": "0.9.22",
+      "date": "2026-11-17",
+      "notes": "0.9.22-beta : écriture du DTC (expérimental, à activer dans l'admin) — steerpoints et menaces préplanifiées modifiés sur le TSD (appui long) ou dans BRIEF › DTC, écrits dans l'ini de mission et/ou le DTC pilote hors 3D, avec sauvegarde et restauration ; route envoyée au groupe (SEND) ; vérification en 3D."
+    },
+    {
+      "version": "0.9.21",
+      "date": "2026-11-17",
+      "notes": "0.9.21-beta : BRIEF › COMM (radios UHF/VHF, comm ladder, saisie ICP), HSI › FUEL (carburant actuel et plan, bingo/joker, graphe), TSD RULER (règle cap/distance) + fiche terrain et déroutement, KNBD › MSN · DATACARD."
+    },
+    {
+      "version": "0.9.20",
+      "date": "2026-11-16",
+      "notes": "Mise à jour plus fiable (lien de l'installateur si elle n'aboutit pas) ; BULLS : BRAA depuis l'avion et entraînement ; TOLD : mesures partagées avec le groupe, carte TOLD dans le kneeboard. Manuel à jour."
+    }
+  ],
+  "notes_en": "From user feedback. SYS page, fuel: the position of the FUEL QTY SEL knob is no longer deduced. BMS does not give it, and a deduction can be wrong in real flight conditions, so the \"FUEL QTY SEL NOT NORM\" warning and the WINGS line are gone. The FWD and AFT pointers are shown as the gauge gives them, and each circuit of the drawing is filled from its pointer. EFI style: when you change the style in the admin, every tablet now takes it at once; before, a tablet that already had its own style ignored the change. A choice made afterwards on the tablet (SET > DISPLAY) still wins. Downloads are now on the Releases page of the public repository; the automatic update is unchanged.",
+  "server_setup_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.20/BMS-Glass-Server-Setup-1.0.0-beta.11.20.exe",
+  "server_linux_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.20/bms-glass-server-linux-amd64",
+  "server_linux_arm64_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.20/bms-glass-server-linux-arm64"
+}

@@ -1,0 +1,39 @@
+# Signs a release of BMS Glass and puts it on main.
+# The release tool pushes the release (files + manifest, no signature) on the branch "a-signer", one commit ahead of
+# main. This workflow runs .github/scripts/publier.sh of main: the files become the assets of a GitHub Release
+# (they are no longer kept in the repository), the manifest is signed with the secret BMS_GLASS_SIGN_KEY, main
+# receives the manifest and its signature together, the branch is deleted and the Discord announcement is posted.
+# A push on the branch "essai-release" only tests the creation of a release (nothing signed, main not touched).
+name: Signature
+on:
+  push:
+    branches: [a-signer, essai-release]
+permissions:
+  contents: write
+concurrency:
+  group: signature
+jobs:
+  signer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BMS_GLASS_SIGN_KEY: ${{ secrets.BMS_GLASS_SIGN_KEY }}
+          DISCORD_RELEASE_WEBHOOK: ${{ secrets.DISCORD_RELEASE_WEBHOOK }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          set -eu
+          git fetch -q origin main
+          # the script of main is used, never that of the branch
+          git show origin/main:.github/scripts/publier.sh > "$RUNNER_TEMP/publier.sh"
+          if [ "$BRANCH" = essai-release ]; then
+            sh "$RUNNER_TEMP/publier.sh" --essai
+            git push -q origin --delete essai-release
+          else
+            sh "$RUNNER_TEMP/publier.sh"
+          fi

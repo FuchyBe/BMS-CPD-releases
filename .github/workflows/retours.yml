@@ -1,0 +1,77 @@
+# Relevé horaire des retours BMS Glass (bugs et suggestions), relais ntfy.sh.
+# Ce dépôt est public : les robots y tournent sans quota. Le robot ne fait que
+# RANGER les fichiers tels qu'ils arrivent, c'est-à-dire CHIFFRÉS (.bmsfb) : il
+# n'a pas la clé privée et ne peut rien lire. Le déchiffrement se fait ailleurs,
+# dans le dépôt privé. Les fichiers vont sur la branche « retours-chiffres »,
+# pour ne pas encombrer la page de téléchargement.
+name: retours
+
+on:
+  schedule:
+    - cron: "23 * * * *" # toutes les heures (les pièces jointes ntfy.sh expirent après ~3 h)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: retours
+  cancel-in-progress: false
+
+env:
+  TOPIC: bmscpd-fb-40d8c57085bcd93260bbcf73
+  BRANCH: retours-chiffres
+  MAX_BYTES: "20000000" # un fichier plus gros que 20 Mo n'est pas un signalement
+
+jobs:
+  releve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Branche de rangement
+        run: |
+          set -eu
+          url="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          if git ls-remote --exit-code --heads "$url" "$BRANCH" >/dev/null 2>&1; then
+            git clone -q --depth 1 --branch "$BRANCH" "$url" box
+          else
+            mkdir box && cd box && git init -q -b "$BRANCH" && git remote add origin "$url"
+            printf '%s\n' "Signalements BMS Glass, chiffrés (.bmsfb). Illisibles sans la clé privée, qui n'est pas ici." > LISEZMOI.txt
+          fi
+      - name: Relevé ntfy.sh
+        working-directory: box
+        run: |
+          set -eu
+          mkdir -p recu
+          since="12h"; [ -s .dernier ] && since="$(cat .dernier)"
+          curl -fsS --max-time 60 "https://ntfy.sh/${TOPIC}/json?poll=1&since=${since}" -o "$RUNNER_TEMP/msgs.ndjson"
+          n=0; last=""; ok=1
+          while IFS= read -r line; do
+            [ -n "$line" ] || continue
+            [ "$(printf '%s' "$line" | jq -r '.event // empty')" = "message" ] || continue
+            id="$(printf '%s' "$line" | jq -r '.id' | tr -cd 'A-Za-z0-9')"
+            att="$(printf '%s' "$line" | jq -r '.attachment.url // empty')"
+            t="$(printf '%s' "$line" | jq -r '.time // 0' | tr -cd '0-9')"
+            [ -n "$id" ] || continue
+            if [ -n "$att" ] && [ ! -e "recu/${t}-${id}.bmsfb" ]; then
+              case "$att" in https://ntfy.sh/file/*) ;; *) echo "pièce jointe ignorée (adresse inattendue)"; last="$id"; continue ;; esac
+              if curl -fsS --max-time 120 --max-filesize "$MAX_BYTES" "$att" -o "$RUNNER_TEMP/att.bin"; then
+                mv "$RUNNER_TEMP/att.bin" "recu/${t}-${id}.bmsfb"; n=$((n+1))
+              else
+                echo "::warning::pièce jointe ${id} non téléchargée (expirée ?)"; ok=0; break
+              fi
+            fi
+            last="$id"
+          done < "$RUNNER_TEMP/msgs.ndjson"
+          # en cas d'échec de téléchargement, on s'arrête avant pour réessayer au passage suivant
+          [ -n "$last" ] && [ "$ok" = 1 ] && printf '%s\n' "$last" > .dernier
+          echo "Nouveaux fichiers : $n"
+      - name: Rangement
+        working-directory: box
+        run: |
+          set -eu
+          git add -A
+          if git diff --cached --quiet; then echo "Rien de nouveau."; exit 0; fi
+          git -c user.name="bmsglass-retours" -c user.email="actions@users.noreply.github.com" commit -q -m "retours chiffrés : relevé automatique"
+          for i in 1 2 3; do git push -q origin "HEAD:${BRANCH}" && exit 0; sleep 5; git pull -q --rebase origin "$BRANCH" || true; done
+          exit 1
