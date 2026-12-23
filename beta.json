@@ -1,12 +1,17 @@
 {
-  "version": "1.0.0-beta.11.20",
-  "url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.20/BMS-Glass.exe",
-  "sha256": "f62ddfc475a25e5c98906ece8be1741c3c491fe683f1c6930b96b932e1cfb36e",
-  "setup_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.20/BMS-Glass-Setup-1.0.0-beta.11.20.exe",
-  "setup_sha256": "bb8f22fcc8a9fab763c8d7b0cda256fc1b6ad67af9c463b490c922a3ddef07af",
-  "notes": "D'après les retours d'utilisateurs. Page SYS, carburant : la position du sélecteur FUEL QTY SEL n'est plus déduite. BMS ne la donne pas et une déduction peut être fausse en conditions réelles : l'avertissement « FUEL QTY SEL NOT NORM » et la ligne WINGS sont supprimés. Les aiguilles FWD et AFT sont affichées telles que la jauge les donne, et chaque circuit du schéma est rempli d'après son aiguille. Style de l'EFI : quand vous changez le style dans l'admin, toutes les tablettes le prennent aussitôt ; avant, une tablette qui avait déjà son propre style ignorait le changement. Un choix fait ensuite sur la tablette (SET › AFFICHAGE) l'emporte de nouveau. Les programmes se téléchargent désormais sur la page Releases du dépôt public ; la mise à jour automatique ne change pas.",
+  "version": "1.0.0-beta.11.21",
+  "url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.21/BMS-Glass.exe",
+  "sha256": "0d2f3b810cd3267715adcfc8c56035e98c53b652c5bc7392e7c6c381ebba4a8a",
+  "setup_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.21/BMS-Glass-Setup-1.0.0-beta.11.21.exe",
+  "setup_sha256": "b1e7bfc6bc3dd7a0670d62cc1299654a92f40d85d39dc52654ff30345be08522",
+  "notes": "Expérimental, désactivé par défaut : les écrans RTT extraits peuvent être retournés un par un (miroir gauche-droite, haut-bas, ou 180°), pour un HUD projeté sur une vraie glace ou des MFD montés à l'envers (admin, Falcon BMS › Écrans RTT › Retourner les images). Mode désactivé, rien ne change : le client RTT de BMS affiche tout comme avant. Seulement sur le PC où tourne BMS. Désactivez le mode avant de désinstaller BMS Glass ou de revenir à une version précédente.",
   "date": "2026-12-23",
   "changelog": [
+    {
+      "version": "1.0.0-beta.11.21",
+      "date": "2026-12-23",
+      "notes": "Expérimental, désactivé par défaut : les écrans RTT extraits peuvent être retournés un par un (miroir gauche-droite, haut-bas, ou 180°), pour un HUD projeté sur une vraie glace ou des MFD montés à l'envers (admin, Falcon BMS › Écrans RTT › Retourner les images). Mode désactivé, rien ne change : le client RTT de BMS affiche tout comme avant. Seulement sur le PC où tourne BMS. Désactivez le mode avant de désinstaller BMS Glass ou de revenir à une version précédente."
+    },
     {
       "version": "1.0.0-beta.11.20",
       "date": "2026-12-23",
@@ -201,15 +206,10 @@
       "version": "0.9.21",
       "date": "2026-11-17",
       "notes": "0.9.21-beta : BRIEF › COMM (radios UHF/VHF, comm ladder, saisie ICP), HSI › FUEL (carburant actuel et plan, bingo/joker, graphe), TSD RULER (règle cap/distance) + fiche terrain et déroutement, KNBD › MSN · DATACARD."
-    },
-    {
-      "version": "0.9.20",
-      "date": "2026-11-16",
-      "notes": "Mise à jour plus fiable (lien de l'installateur si elle n'aboutit pas) ; BULLS : BRAA depuis l'avion et entraînement ; TOLD : mesures partagées avec le groupe, carte TOLD dans le kneeboard. Manuel à jour."
     }
   ],
-  "notes_en": "From user feedback. SYS page, fuel: the position of the FUEL QTY SEL knob is no longer deduced. BMS does not give it, and a deduction can be wrong in real flight conditions, so the \"FUEL QTY SEL NOT NORM\" warning and the WINGS line are gone. The FWD and AFT pointers are shown as the gauge gives them, and each circuit of the drawing is filled from its pointer. EFI style: when you change the style in the admin, every tablet now takes it at once; before, a tablet that already had its own style ignored the change. A choice made afterwards on the tablet (SET > DISPLAY) still wins. Downloads are now on the Releases page of the public repository; the automatic update is unchanged.",
-  "server_setup_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.20/BMS-Glass-Server-Setup-1.0.0-beta.11.20.exe",
-  "server_linux_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.20/bms-glass-server-linux-amd64",
-  "server_linux_arm64_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.20/bms-glass-server-linux-arm64"
+  "notes_en": "Experimental, off by default: the exported RTT displays can be flipped, one by one: mirrored left to right, mirrored top to bottom, or turned by 180 degrees. Made for a HUD projected on real glass and for MFDs mounted upside down (admin, Falcon BMS > RTT displays > Flip the images). With the mode off, nothing changes: the RTT client of BMS shows everything as before. It works on the PC that runs BMS. Turn the mode off before uninstalling BMS Glass or going back to an earlier version.",
+  "server_setup_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.21/BMS-Glass-Server-Setup-1.0.0-beta.11.21.exe",
+  "server_linux_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.21/bms-glass-server-linux-amd64",
+  "server_linux_arm64_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.21/bms-glass-server-linux-arm64"
 }
