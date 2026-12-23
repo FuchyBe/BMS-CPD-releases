@@ -10,6 +10,8 @@
 #
 #   publier.sh            publish the release of the branch
 #   publier.sh --essai    test: create a release with a small file, read it back by its public address, delete it
+#   publier.sh --etiquettes  maintenance: move the tag of the release named by beta.json to the head of main
+#                         (used once, after the history was restarted on 23/12/2026; the assets are not touched)
 #
 # Order: the release and its assets first, checked by their public address against the checksums of the manifest;
 # main last. If anything fails before, main is not touched and no installed copy sees the new version.
@@ -30,6 +32,18 @@ if [ "${1:-}" = "--essai" ]; then
   gh release delete "$TAG" --repo "$REPO" --cleanup-tag --yes
   [ "$ok" = 1 ] || { echo "essai: the asset read back is not the file sent"; exit 1; }
   echo "essai OK: release created, asset read back by its public address, release deleted"
+  exit 0
+fi
+
+if [ "${1:-}" = "--etiquettes" ]; then
+  git fetch -q origin main
+  HEAD_MAIN=$(git rev-parse origin/main)
+  git show origin/main:beta.json > "$T/beta.json"
+  TAG="v$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1], encoding="utf-8"))["version"])' "$T/beta.json")"
+  gh release view "$TAG" --repo "$REPO" >/dev/null || { echo "no release $TAG"; exit 1; }
+  OLD=$(gh api "repos/$REPO/git/ref/tags/$TAG" --jq .object.sha)
+  gh api -X PATCH "repos/$REPO/git/refs/tags/$TAG" -f sha="$HEAD_MAIN" -F force=true >/dev/null
+  echo "$TAG: $OLD -> $HEAD_MAIN"
   exit 0
 fi
 

@@ -4,10 +4,11 @@
 # (they are no longer kept in the repository), the manifest is signed with the secret BMS_GLASS_SIGN_KEY, main
 # receives the manifest and its signature together, the branch is deleted and the Discord announcement is posted.
 # A push on the branch "essai-release" only tests the creation of a release (nothing signed, main not touched).
+# A push on the branch "entretien-etiquettes" moves the tag of the current release to the head of main, nothing else.
 name: Signature
 on:
   push:
-    branches: [a-signer, essai-release]
+    branches: [a-signer, essai-release, entretien-etiquettes]
 permissions:
   contents: write
 concurrency:
@@ -34,6 +35,9 @@ jobs:
           if [ "$BRANCH" = essai-release ]; then
             sh "$RUNNER_TEMP/publier.sh" --essai
             git push -q origin --delete essai-release
+          elif [ "$BRANCH" = entretien-etiquettes ]; then
+            sh "$RUNNER_TEMP/publier.sh" --etiquettes
+            git push -q origin --delete entretien-etiquettes
           else
             sh "$RUNNER_TEMP/publier.sh"
           fi
