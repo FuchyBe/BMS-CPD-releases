@@ -1,12 +1,17 @@
 {
-  "version": "1.0.0-beta.11.22",
-  "url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.22/BMS-Glass.exe",
-  "sha256": "5a8f105e6cd7d064c3def54cf086ee5f435c82083f93f9de485d7ffa19aa79ea",
-  "setup_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.22/BMS-Glass-Setup-1.0.0-beta.11.22.exe",
-  "setup_sha256": "5ff4390b40e76d3fcfea2211c93b3b8969fc074ffac3d69dbfd8be67ceab0bd4",
-  "notes": "Points cibles corrigés : sans clic sur PRINT, les cibles de la mission précédente pouvaient se poser sur les points de la nouvelle. BMS Glass compare maintenant le dernier briefing au plan de vol et n'affiche aucune cible s'ils ne correspondent pas. Briefing page par page, sans ligne coupée, avec un compteur (touches PAGE, ou un doigt vers le haut ou le bas ; sur le CPD, la touche PGS redonne le défilement libre). Page SYS : le dessin prend toute la largeur. RWR du CPD : petit repère du nord en option (SET › AFFICHAGE), désactivé par défaut.",
-  "date": "2026-12-28",
+  "version": "1.0.0-beta.11.23",
+  "url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.23/BMS-Glass.exe",
+  "sha256": "c047ca01e6926710c4f490b8dd4d0f249d538dae08adcf8efe7ad965ec9eef61",
+  "setup_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.23/BMS-Glass-Setup-1.0.0-beta.11.23.exe",
+  "setup_sha256": "168e3e5e9328261148da4407f5994da0305035722154142c4c3c425b71514b75",
+  "notes": "Rapports de bug : à envoyer sur Discord. Beaucoup de rapports envoyés depuis l'appli n'arrivaient jamais ; l'appli prépare maintenant un fichier chiffré que vous déposez sur le Discord. Si vous avez signalé un bug sans réponse, renvoyez-le ainsi. Afficheur de menaces : repères nord, est, sud et ouest ; en option sur la page RWR du CPD. Si BMS Glass ne répond plus, il écrit une trace, jointe au rapport suivant.",
+  "date": "2026-12-31",
   "changelog": [
+    {
+      "version": "1.0.0-beta.11.23",
+      "date": "2026-12-31",
+      "notes": "Rapports de bug : à envoyer sur Discord. Beaucoup de rapports envoyés depuis l'appli n'arrivaient jamais ; l'appli prépare maintenant un fichier chiffré que vous déposez sur le Discord. Si vous avez signalé un bug sans réponse, renvoyez-le ainsi. Afficheur de menaces : repères nord, est, sud et ouest ; en option sur la page RWR du CPD. Si BMS Glass ne répond plus, il écrit une trace, jointe au rapport suivant."
+    },
     {
       "version": "1.0.0-beta.11.22",
       "date": "2026-12-28",
@@ -201,15 +206,10 @@
       "version": "0.9.23",
       "date": "2026-11-17",
       "notes": "0.9.23-beta : fiabilité du partage de groupe (vraies limites ntfy.sh, refus avant envoi, file d'envoi, reprise sans perte, reconnexion au réveil et au changement de réseau), bandeau LNK, documents par référence, plafonds de taille par type ; objets du groupe modifiés en local jusqu'à ENVOYER LA MODIF, suppression pour tous réservée au créateur ; mesures TOLD séparées par type d'avion."
-    },
-    {
-      "version": "0.9.22",
-      "date": "2026-11-17",
-      "notes": "0.9.22-beta : écriture du DTC (expérimental, à activer dans l'admin) — steerpoints et menaces préplanifiées modifiés sur le TSD (appui long) ou dans BRIEF › DTC, écrits dans l'ini de mission et/ou le DTC pilote hors 3D, avec sauvegarde et restauration ; route envoyée au groupe (SEND) ; vérification en 3D."
     }
   ],
-  "notes_en": "Target waypoints fixed: without a click on PRINT, the targets of the previous mission could land on the steerpoints of the new one. BMS Glass now compares the last briefing with the flight plan and shows no target when they do not match. Briefing page by page, with no line cut and a page counter (PAGE keys, or a finger up or down; on the CPD the PGS key gives the free scroll back). SYS page: the drawing uses the full width. RWR of the CPD: optional small north pointer (SET > DISPLAY), off by default.",
-  "server_setup_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.22/BMS-Glass-Server-Setup-1.0.0-beta.11.22.exe",
-  "server_linux_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.22/bms-glass-server-linux-amd64",
-  "server_linux_arm64_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.22/bms-glass-server-linux-arm64"
+  "notes_en": "Bug reports now go through Discord: many reports sent from the app never arrived. The app now prepares an encrypted file that you drop on the Discord yourself (Help & feedback > Prepare the report). If you reported a bug and got no answer, please send it again this way. Threat display: north, east, south and west marks, also available as an option on the CPD RWR page. If BMS Glass stops answering (\"server unreachable\"), it now writes a trace that is attached to your next report.",
+  "server_setup_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.23/BMS-Glass-Server-Setup-1.0.0-beta.11.23.exe",
+  "server_linux_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.23/bms-glass-server-linux-amd64",
+  "server_linux_arm64_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.23/bms-glass-server-linux-arm64"
 }
