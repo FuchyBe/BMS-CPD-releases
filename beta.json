@@ -1,12 +1,17 @@
 {
-  "version": "1.0.0-beta.11.23",
-  "url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.23/BMS-Glass.exe",
-  "sha256": "c047ca01e6926710c4f490b8dd4d0f249d538dae08adcf8efe7ad965ec9eef61",
-  "setup_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.23/BMS-Glass-Setup-1.0.0-beta.11.23.exe",
-  "setup_sha256": "168e3e5e9328261148da4407f5994da0305035722154142c4c3c425b71514b75",
-  "notes": "Rapports de bug : à envoyer sur Discord. Beaucoup de rapports envoyés depuis l'appli n'arrivaient jamais ; l'appli prépare maintenant un fichier chiffré que vous déposez sur le Discord. Si vous avez signalé un bug sans réponse, renvoyez-le ainsi. Afficheur de menaces : repères nord, est, sud et ouest ; en option sur la page RWR du CPD. Si BMS Glass ne répond plus, il écrit une trace, jointe au rapport suivant.",
+  "version": "1.0.0-beta.11.24",
+  "url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.24/BMS-Glass.exe",
+  "sha256": "b7680741c55977a33b31b6fb829ccce8611a6cdbf7aedf34f44a53f0c4207c0f",
+  "setup_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.24/BMS-Glass-Setup-1.0.0-beta.11.24.exe",
+  "setup_sha256": "a27c8a456981590d8f2f823c7d868a96dc3016359dbb25be6bb721073dd7af90",
+  "notes": "Afficheur de menaces plus proche du vrai : cercles et graduations en gris épais, petit cercle intérieur ajouté, repère du sud plus long. Le même aspect est en option sur la page RWR du CPD : SET › AFFICHAGE, « RWR : cercles gris et repères N, E, S, O ».",
   "date": "2026-12-31",
   "changelog": [
+    {
+      "version": "1.0.0-beta.11.24",
+      "date": "2026-12-31",
+      "notes": "Afficheur de menaces plus proche du vrai : cercles et graduations en gris épais, petit cercle intérieur ajouté, repère du sud plus long. Le même aspect est en option sur la page RWR du CPD : SET › AFFICHAGE, « RWR : cercles gris et repères N, E, S, O »."
+    },
     {
       "version": "1.0.0-beta.11.23",
       "date": "2026-12-31",
@@ -201,15 +206,10 @@
       "version": "0.9.24",
       "date": "2026-11-17",
       "notes": "0.9.24-beta : serveur d'escadrille en IP directe (case dans l'admin ou bmscpd -relay sur un serveur dédié, jeton + empreinte, annonce automatique, VPN détecté) ; DLINK GRP (positions à l'estime, MON ÉTAT, joker/bingo/winchester) avec le serveur ; COMAO (code + phrase, pousser au vol, couches ESC/COMAO, promouvoir, fin = effacement) ; LNK par canal."
-    },
-    {
-      "version": "0.9.23",
-      "date": "2026-11-17",
-      "notes": "0.9.23-beta : fiabilité du partage de groupe (vraies limites ntfy.sh, refus avant envoi, file d'envoi, reprise sans perte, reconnexion au réveil et au changement de réseau), bandeau LNK, documents par référence, plafonds de taille par type ; objets du groupe modifiés en local jusqu'à ENVOYER LA MODIF, suppression pour tous réservée au créateur ; mesures TOLD séparées par type d'avion."
     }
   ],
-  "notes_en": "Bug reports now go through Discord: many reports sent from the app never arrived. The app now prepares an encrypted file that you drop on the Discord yourself (Help & feedback > Prepare the report). If you reported a bug and got no answer, please send it again this way. Threat display: north, east, south and west marks, also available as an option on the CPD RWR page. If BMS Glass stops answering (\"server unreachable\"), it now writes a trace that is attached to your next report.",
-  "server_setup_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.23/BMS-Glass-Server-Setup-1.0.0-beta.11.23.exe",
-  "server_linux_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.23/bms-glass-server-linux-amd64",
-  "server_linux_arm64_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.23/bms-glass-server-linux-arm64"
+  "notes_en": "The threat display is closer to the real one: thick grey rings and ticks, the small inner ring, and a longer south mark. The same look is an option on the CPD RWR page: SET > DISPLAY, \"RWR: grey rings and N, E, S, W marks\".",
+  "server_setup_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.24/BMS-Glass-Server-Setup-1.0.0-beta.11.24.exe",
+  "server_linux_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.24/bms-glass-server-linux-amd64",
+  "server_linux_arm64_url": "https://github.com/FuchyBe/BMS-CPD-releases/releases/download/v1.0.0-beta.11.24/bms-glass-server-linux-arm64"
 }
